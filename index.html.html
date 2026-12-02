@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riyaan B.N | Under the Sea Birthday Invitation</title>
+<meta name="description" content="Dive in and celebrate Riyaan B.N's 1st Birthday on Wednesday, 20 January 2027, 6:30 PM onwards at Palmshore, Anna Nagar, Chennai.">
+<meta name="theme-color" content="#0A3D62">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A3D62'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23FFE7A0' font-family='Georgia,serif' font-weight='700'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Hanken+Grotesk:wght@400;500;700&family=Noto+Serif+Tamil:wght@600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Deep Ocean & Seafoam-Pearl Palette */
+  --ocean-top: #0A3D62;
+  --ocean-mid: #072B47;
+  --ocean-deep: #041C32;
+  --cyan: #00B4D8;
+  --aqua: #48CAE4;
+  --kelp: #0E7490;
+  --coral: #FF6B81;
+  --coral-soft: #FF9EB5;
+  --gold: #D4A243;
+  --gold-hi: #FFE7A0;
+  --paper: #F3FAFC;
+  --paper-bright: #FCFDFD;
+  --ink: #0F2C3F;
+  --muted: #3A5A70;
+
+  /* Typography matching the reference card */
+  --script: "Pinyon Script", "Snell Roundhand", cursive;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --tamil: "Noto Serif Tamil", "Latha", serif;
+  --pop: cubic-bezier(.34, 1.56, .64, 1);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+h1, h2, h3 { font-weight: 600; text-wrap: balance; }
+a { color: inherit; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+
+.gold-text {
+  background: linear-gradient(135deg, #6E4A08 0%, #B88628 32%, #DFAA3E 50%, #9E6E16 74%, #5C3D05 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 3px rgba(10, 61, 98, .16));
+}
+
+/* ---------- Scroll Progress Bar ---------- */
+#bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  z-index: 90;
+  background: linear-gradient(90deg, var(--cyan), var(--gold-hi), var(--coral));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+/* ---------- Full-Screen Underwater Canvas ---------- */
+#fx {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 60;
+}
+
+/* ---------- Opening Split Curtain Gate ---------- */
+.gate {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+.gate .half {
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 50.5%;
+  background: linear-gradient(180deg, var(--ocean-top) 0%, var(--ocean-mid) 55%, var(--ocean-deep) 100%);
+  background-image:
+    repeating-linear-gradient(90deg, rgba(72, 202, 228, .06) 0 2px, transparent 2px 44px),
+    radial-gradient(520px 420px at 50% 45%, rgba(0, 180, 216, .22), transparent 72%),
+    linear-gradient(180deg, var(--ocean-top), var(--ocean-deep));
+  transition: transform .9s cubic-bezier(.7, 0, .2, 1);
+}
+.gate .l { left: 0; border-right: 2px solid var(--gold); }
+.gate .r { right: 0; border-left: 2px solid var(--gold); }
+.gate.open .l { transform: translateX(-101%); }
+.gate.open .r { transform: translateX(101%); }
+
+.seal {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  padding: 24px;
+  animation: sealIn .75s .05s both var(--pop);
+  transition: opacity .35s, transform .5s;
+}
+.gate.open .seal { opacity: 0; transform: scale(1.22); }
+
+.medal {
+  position: relative;
+  width: min(58vw, 220px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #FFFFFF, #E5F6FA 75%, #CBEBF5 100%);
+  border: 3px solid var(--gold);
+  box-shadow: 0 0 0 8px rgba(255, 231, 160, .32), 0 18px 50px rgba(0, 0, 0, .42);
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+  padding: 14px;
+  animation: bob 1.8s ease-in-out infinite;
+}
+.medal::after {
+  content: "";
+  position: absolute;
+  inset: -9px;
+  border-radius: 50%;
+  border: 3px solid var(--gold-hi);
+  animation: ring 1.6s ease-out infinite;
+}
+.seal .tam {
+  font-family: var(--tamil);
+  font-size: 1.95rem;
+  color: var(--gold-hi);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, .35);
+}
+.seal .sub {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  opacity: .92;
+  margin-top: 2px;
+}
+.seal .tap {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold-hi), var(--gold));
+  color: var(--ocean-deep);
+  font-weight: 700;
+  font-size: .82rem;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .3);
+  animation: bob 1.3s ease-in-out infinite;
+}
+
+@keyframes sealIn { from { opacity: 0; transform: translateY(24px) scale(.82); } to { opacity: 1; transform: none; } }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes ring { from { transform: scale(1); opacity: .9; } to { transform: scale(1.34); opacity: 0; } }
+
+/* ---------- Entrance Choreography ---------- */
+.js:not(.go) .an { opacity: 0; }
+.go .an { animation: fadeInUp .72s var(--pop) both; animation-delay: calc(var(--d, 0) * 1s); }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(30px) scale(.92); } to { opacity: 1; transform: none; } }
+
+.ch { display: inline-block; padding: 0 .02em; transition: transform .2s var(--pop); }
+.js:not(.go) .ch { opacity: 0; }
+.go .ch { animation: letterPop .68s var(--pop) both; animation-delay: calc(.32s + var(--i) * .048s); }
+.ch:hover { transform: translateY(-10px) rotate(-5deg); color: var(--cyan); }
+@keyframes letterPop {
+  0% { opacity: 0; transform: translateY(44px) scale(.3) rotate(-14deg); }
+  60% { opacity: 1; transform: translateY(-10px) scale(1.12) rotate(3deg); }
+  100% { opacity: 1; transform: none; }
+}
+
+/* ---------- Split-Card Shell Layout ---------- */
+.shell { position: relative; }
+.wrap { max-width: 620px; margin: 0 auto; padding: 0 24px; }
+
+.js .rv { transition: opacity .55s ease, transform .65s var(--pop); }
+.js .rv:not(.in) { opacity: .12; transform: translateY(34px) scale(.97); }
+.js .rv.d1 { transition-delay: .08s; }
+.js .rv.d2 { transition-delay: .16s; }
+.js .rv.d3 { transition-delay: .24s; }
+
+.label {
+  font-size: .72rem;
+  letter-spacing: .34em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--kelp);
+}
+
+@media (min-width: 900px) {
+  .shell { display: grid; grid-template-columns: minmax(350px, 32vw) 1fr; }
+  .shell > .panel {
+    grid-column: 1;
+    grid-row: 1 / 30;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    align-self: start;
+  }
+  .shell > :not(.panel) { grid-column: 2; }
+}
+
+/* ---------- Hero Cover ---------- */
+.cover {
+  position: relative;
+  text-align: center;
+  padding: 175px 20px 68px;
+  overflow: hidden;
+  background:
+    radial-gradient(640px 300px at 50% -2%, rgba(255, 255, 255, .78), rgba(72, 202, 228, .16) 55%, transparent 78%),
+    radial-gradient(540px 360px at 50% 38%, rgba(0, 180, 216, .14), transparent 72%),
+    radial-gradient(420px 260px at 8% 10%, rgba(255, 107, 129, .12), transparent 70%),
+    radial-gradient(420px 280px at 94% 72%, rgba(212, 162, 67, .16), transparent 70%),
+    linear-gradient(180deg, #DCF4FC 0%, var(--paper) 60%, var(--paper-bright) 100%);
+}
+
+/* Rotating Ocean Compass, Sand-Dollar & Bubble Mandala */
+.mandala {
+  position: absolute;
+  left: 50%;
+  top: 220px;
+  width: min(130vw, 640px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -6%);
+  pointer-events: none;
+}
+.mandala svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+}
+.mandala .a { animation: spin 34s linear infinite; opacity: .36; }
+.mandala .b { animation: spin 52s linear infinite reverse; opacity: .28; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Interactive Pearl & Seafoam Garland under Sunlit Water Surface */
+.water-surface {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 46px;
+  z-index: 4;
+  pointer-events: none;
+}
+.water-surface svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.strands {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 160px;
+  z-index: 3;
+}
+.strands svg.garland {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+.swag {
+  cursor: pointer;
+  animation: swagFloat 3.6s ease-in-out infinite alternate;
+  transition: filter .25s;
+}
+.swag.hit { animation: swagRipple .85s var(--pop) 1; }
+@keyframes swagFloat {
+  from { transform: translateY(0); }
+  to { transform: translateY(3px); }
+}
+@keyframes swagRipple {
+  0% { transform: translateY(0) scaleY(1); }
+  30% { transform: translateY(5px) scaleY(1.06); }
+  65% { transform: translateY(-2px) scaleY(.97); }
+  100% { transform: translateY(0) scaleY(1); }
+}
+
+.cover > *:not(.strands):not(.mandala):not(.water-surface) { position: relative; z-index: 2; }
+.tam-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-family: var(--sans);
+  font-size: clamp(1.22rem, 3.4vw, 1.54rem);
+  font-weight: 700;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--ocean-top);
+}
+.tam-pill .sep {
+  color: var(--gold);
+  font-size: 1.15rem;
+  line-height: 1;
+}
+.tam-pill .num1 {
+  display: inline-block;
+  font-size: 1.72em;
+  font-weight: 700;
+  line-height: .88;
+  letter-spacing: 0;
+  margin-right: .28em;
+}
+.tam-pill .ord {
+  display: inline-block;
+  vertical-align: top;
+  font-size: .36em;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: lowercase;
+  line-height: 1;
+  margin-top: .14em;
+  margin-left: .04em;
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  max-width: 420px;
+  margin: 12px auto 0;
+  font-size: .74rem;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--kelp);
+}
+.eyebrow::before,
+.eyebrow::after {
+  content: "";
+  flex: 1;
+  max-width: 56px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold));
+}
+.eyebrow::after {
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
+.lead {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.28rem;
+  color: var(--ocean-top);
+  margin-top: 8px;
+  opacity: .9;
+}
+.names {
+  font-family: var(--script);
+  font-weight: 400;
+  color: var(--ocean-top);
+  font-size: clamp(3.3rem, 13.5vw, 5.6rem);
+  line-height: 1.08;
+  margin-top: 4px;
+  text-shadow: 0 3px 0 rgba(0, 180, 216, .22);
+}
+.names .nm { display: block; }
+
+/* Self-drawing Ocean Wave & Scallop Shell Divider */
+.inf { width: 185px; margin: 6px auto 0; display: block; }
+.inf .wave-draw {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.inf .shell-crest {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: scale(.65);
+  transition: opacity .5s ease 1.1s, transform .6s var(--pop) 1.1s;
+}
+.go .inf .wave-draw { animation: draw 1.1s .85s ease forwards; }
+.go .inf .shell-crest { opacity: 1; transform: scale(1); }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+.date {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-style: italic;
+  font-size: 1.65rem;
+  color: var(--kelp);
+  letter-spacing: .03em;
+  margin-top: 16px;
+}
+.invite {
+  max-width: 36ch;
+  margin: 12px auto 0;
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  line-height: 1.42;
+  color: var(--ink);
+}
+
+/* ---------- Rolling Tidal Wave Marquee Banners ---------- */
+.ribbon {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  height: 98px;
+  display: flex;
+  align-items: center;
+  margin: 18px 0;
+  color: #fff;
+  background-color: transparent;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 98' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='w1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300A8CC'/%3E%3Cstop offset='50%25' stop-color='%230A5B88'/%3E%3Cstop offset='100%25' stop-color='%23063354'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0,20 C50,5 110,6 175,20 C240,34 310,35 360,20 L360,80 C310,93 240,67 175,80 C110,93 50,67 0,80 Z' fill='%2348CAE4' opacity='.35'/%3E%3Cpath d='M0,20 C50,5 110,5 175,20 C240,35 310,35 360,20 L360,78 C310,92 240,92 175,78 C110,64 50,64 0,78 Z' fill='url(%23w1)'/%3E%3Cpath d='M0,44 C60,34 120,54 180,44 C240,34 300,54 360,44 L360,78 C310,92 240,92 175,78 C110,64 50,64 0,78 Z' fill='%23041C32' opacity='.22'/%3E%3Cpath d='M0,20 C50,5 110,5 175,20 C240,35 310,35 360,20' fill='none' stroke='%23FFFFFF' stroke-width='2.6' opacity='.88'/%3E%3Cpath d='M0,78 C50,64 110,64 175,78 C240,92 310,92 360,78' fill='none' stroke='%2390E0EF' stroke-width='1.8' opacity='.75'/%3E%3Ccircle cx='78' cy='14' r='2.2' fill='%23FFFFFF' opacity='.85'/%3E%3Ccircle cx='90' cy='11' r='1.4' fill='%23FFFFFF' opacity='.7'/%3E%3Ccircle cx='286' cy='25' r='2' fill='%23FFFFFF' opacity='.8'/%3E%3C/svg%3E");
+  background-size: 360px 98px;
+  background-repeat: repeat-x;
+  animation: waveSlide 9s linear infinite;
+}
+.ribbon.rev {
+  color: #FFFDF6;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 98' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='w2' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0%25' stop-color='%230E7490'/%3E%3Cstop offset='50%25' stop-color='%230A3D62'/%3E%3Cstop offset='100%25' stop-color='%23041C32'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0,20 C50,35 110,35 175,20 C240,5 310,5 360,20 L360,80 C310,66 240,92 175,80 C110,68 50,92 0,80 Z' fill='%2300B4D8' opacity='.32'/%3E%3Cpath d='M0,20 C50,35 110,35 175,20 C240,5 310,5 360,20 L360,78 C310,64 240,64 175,78 C110,92 50,92 0,78 Z' fill='url(%23w2)'/%3E%3Cpath d='M0,50 C60,60 120,40 180,50 C240,60 300,40 360,50 L360,78 C310,64 240,64 175,78 C110,92 50,92 0,78 Z' fill='%2348CAE4' opacity='.16'/%3E%3Cpath d='M0,20 C50,35 110,35 175,20 C240,5 310,5 360,20' fill='none' stroke='%2390E0EF' stroke-width='2.4' opacity='.88'/%3E%3Cpath d='M0,78 C50,92 110,92 175,78 C240,64 310,64 360,78' fill='none' stroke='%23FFE7A0' stroke-width='1.5' opacity='.68'/%3E%3Ccircle cx='274' cy='13' r='2.2' fill='%23FFFFFF' opacity='.85'/%3E%3Ccircle cx='286' cy='10' r='1.4' fill='%23FFE7A0' opacity='.8'/%3E%3C/svg%3E");
+  animation: waveSlideRev 10s linear infinite;
+}
+@keyframes waveSlide { from { background-position-x: 0; } to { background-position-x: 360px; } }
+@keyframes waveSlideRev { from { background-position-x: 0; } to { background-position-x: -360px; } }
+.track {
+  display: flex;
+  width: max-content;
+  animation: run 18s linear infinite;
+}
+.ribbon.rev .track { animation-direction: reverse; }
+.track span {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 10px 0;
+  text-shadow: 0 2px 8px rgba(4, 28, 50, .42);
+}
+.track span::after {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: var(--gold-hi);
+  transform: rotate(45deg);
+  margin: 0 1.3em .12em 1.5em;
+}
+.ribbon.rev .track span::after { background: var(--coral-soft); }
+@keyframes run { to { transform: translateX(-50%); } }
+
+/* ---------- Sticky Deep Ocean Left Panel ---------- */
+.panel {
+  background: linear-gradient(180deg, var(--ocean-top) 0%, var(--ocean-mid) 56%, var(--ocean-deep) 100%);
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  background-image:
+    repeating-linear-gradient(90deg, rgba(72, 202, 228, .05) 0 2px, transparent 2px 46px),
+    radial-gradient(460px 300px at 50% 0%, rgba(72, 202, 228, .22), transparent 70%),
+    linear-gradient(180deg, var(--ocean-top) 0%, var(--ocean-mid) 55%, var(--ocean-deep) 100%);
+}
+.panel::after {
+  content: "";
+  position: absolute;
+  top: -20%; bottom: -20%; left: 0;
+  width: 60%;
+  background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .14), transparent);
+  transform: translateX(-120%) skewX(-18deg);
+  animation: sheen 5s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes sheen {
+  0%, 35% { transform: translateX(-120%) skewX(-18deg); }
+  100% { transform: translateX(260%) skewX(-18deg); }
+}
+.panel-in {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 2.2vh, 22px);
+  padding: 48px 24px;
+  text-align: center;
+}
+.pre { font-family: var(--serif); font-style: italic; font-size: 1.32rem; color: var(--gold-hi); }
+.forever {
+  font-family: var(--script);
+  font-size: clamp(3.4rem, 8.5vw, 5.4rem);
+  line-height: 1;
+  margin-top: -6px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, .28);
+}
+.hr {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(240px, 72%);
+  color: var(--gold-hi);
+  margin: 0 auto;
+}
+.hr::before, .hr::after { content: ""; flex: 1; height: 1px; background: currentColor; opacity: .65; }
+.hr svg { width: 18px; height: 18px; fill: currentColor; animation: beat 1.2s ease-in-out infinite; }
+
+.mono {
+  flex-shrink: 0;
+  width: min(44vw, clamp(136px, 21vh, 190px));
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #FFFFFF, #E6F7FC 75%, #CBEBF5 100%);
+  border: 2.5px solid var(--gold);
+  box-shadow: 0 0 0 6px rgba(255, 231, 160, .28), 0 16px 40px rgba(0, 0, 0, .35);
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  transition: transform .4s var(--pop);
+  cursor: pointer;
+}
+.mono:hover { transform: rotate(8deg) scale(1.06); }
+
+.std { font-family: var(--script); font-size: 2.35rem; line-height: 1; margin-top: 2px; }
+.month { width: min(300px, 100%); }
+.mh {
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  color: var(--gold-hi);
+}
+.grid { display: grid; grid-template-columns: repeat(7, 1fr); }
+.grid span {
+  display: grid;
+  place-items: center;
+  height: clamp(26px, 4.1vh, 34px);
+  font-size: .95rem;
+  font-variant-numeric: tabular-nums;
+  position: relative;
+}
+.grid .h { font-weight: 700; font-size: .82rem; color: var(--aqua); }
+.grid .on {
+  font-weight: 700;
+  font-size: .88rem;
+  color: var(--ocean-deep);
+  z-index: 1;
+  cursor: pointer;
+}
+.grid .on::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  z-index: -1;
+  background: linear-gradient(135deg, #FFF9D6 0%, #FFE066 24%, #D4A243 48%, #FFF5BD 72%, #B88628 100%);
+  background-size: 220% 220%;
+  filter: drop-shadow(0 0 7px rgba(255, 224, 102, .9)) drop-shadow(0 0 14px rgba(212, 162, 67, .6));
+  animation: starShine 2.2s ease-in-out infinite, beat 1.3s ease-in-out infinite;
+  -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 1.2 L14.9 8.2 L22.5 8.8 L16.7 13.8 L18.5 21.3 L12 17.3 L5.5 21.3 L7.3 13.8 L1.5 8.8 L9.1 8.2 Z'/></svg>") center/contain no-repeat;
+  mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 1.2 L14.9 8.2 L22.5 8.8 L16.7 13.8 L18.5 21.3 L12 17.3 L5.5 21.3 L7.3 13.8 L1.5 8.8 L9.1 8.2 Z'/></svg>") center/contain no-repeat;
+}
+.grid .on::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  right: 1px;
+  width: 9px;
+  height: 9px;
+  background: #FFFFFF;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+  animation: starGlint 1.8s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes starShine {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes starGlint {
+  0%, 100% { transform: scale(.4) rotate(0deg); opacity: .35; }
+  50% { transform: scale(1.15) rotate(45deg); opacity: 1; }
+}
+@keyframes beat { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+
+.count { font-family: var(--serif); font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.count b { display: inline-block; font-weight: 700; color: var(--gold-hi); font-size: 1.48rem; }
+.count b.t { animation: tk .3s var(--pop); }
+@keyframes tk { from { transform: translateY(-6px) scale(1.25); } to { transform: none; } }
+.count small {
+  display: block;
+  font-family: var(--sans);
+  font-size: .7rem;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  opacity: .85;
+  margin-top: 3px;
+}
+
+/* ---------- Birthday Note & Swinging Sea Animals ---------- */
+.note { padding: 56px 0 24px; }
+.note h2 {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 8vw, 3.3rem);
+  color: var(--ocean-top);
+  line-height: 1.2;
+}
+.note .big {
+  font-family: var(--serif);
+  font-size: 2.15rem;
+  line-height: 1.15;
+  color: var(--kelp);
+  margin-top: 6px;
+  font-weight: 700;
+}
+.note p { margin-top: 14px; max-width: 56ch; color: var(--ink); }
+.note .sign {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.38rem;
+  color: var(--ocean-top);
+  margin-top: 20px;
+}
+.ocean-crest {
+  margin: 34px auto 0;
+  width: min(100%, 460px);
+  animation: seaSwing 4.2s ease-in-out infinite;
+  transform-origin: 50% 50%;
+}
+@keyframes seaSwing {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+/* ---------- Ticket-Style Event Section ---------- */
+.events { padding: 36px 0 56px; }
+.events .head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 10px;
+}
+.events h2 { font-family: var(--serif); font-size: 2rem; color: var(--ocean-top); white-space: nowrap; }
+
+.ticket {
+  display: grid;
+  grid-template-columns: 118px 1fr;
+  border-bottom: 1px solid rgba(212, 162, 67, .55);
+  padding: 28px 14px;
+  margin-top: 10px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .65);
+  transition: transform .3s var(--pop), background .3s, box-shadow .3s;
+}
+.ticket:hover {
+  transform: translateY(-4px);
+  background: #fff;
+  box-shadow: 0 16px 34px rgba(10, 61, 98, .12);
+}
+.num { text-align: center; padding-right: 16px; }
+.num b {
+  display: block;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 4.7rem;
+  line-height: .9;
+  letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums;
+  transition: transform .3s var(--pop);
+}
+.ticket:hover .num b { transform: scale(1.12) rotate(-3deg); }
+.num span {
+  display: block;
+  margin-top: 8px;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--kelp);
+}
+.num em { display: block; font-family: var(--serif); font-size: 1.08rem; color: var(--ocean-top); }
+
+.info { border-left: 2px dotted var(--gold); padding-left: 20px; }
+.info h3 {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  color: var(--coral);
+}
+.info .t {
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--ocean-top);
+  margin-top: 6px;
+}
+.info .v { margin-top: 8px; line-height: 1.48; font-weight: 600; color: var(--ink); }
+.info .v small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: .92rem;
+  margin-top: 2px;
+}
+.info .v small.landmark {
+  margin-top: 7px;
+  color: var(--kelp);
+  font-weight: 600;
+}
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .88rem;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--ocean-top);
+  color: var(--ocean-top);
+  background: transparent;
+  transition: transform .2s var(--pop), background .2s, color .2s, border-color .2s;
+}
+.btn.solid { background: var(--ocean-top); color: #fff; }
+.btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: var(--kelp);
+  border-color: var(--kelp);
+  color: #fff;
+}
+
+/* ---------- Underwater Photo Showcase ---------- */
+.photo {
+  background:
+    radial-gradient(640px 360px at 50% 10%, rgba(72, 202, 228, .28), transparent 68%),
+    radial-gradient(700px 420px at 50% 45%, #0D4B73, var(--ocean-deep) 74%);
+  color: #fff;
+  padding: 68px 0 74px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: conic-gradient(from 165deg at 50% -12%, transparent 0deg, rgba(255, 255, 255, .11) 12deg, transparent 24deg, rgba(72, 202, 228, .09) 34deg, transparent 48deg);
+  pointer-events: none;
+}
+.photo h2 {
+  font-family: var(--script);
+  font-weight: 400;
+  font-size: clamp(2.7rem, 9vw, 3.9rem);
+  line-height: 1.2;
+  margin-top: 4px;
+  position: relative;
+}
+.photo .label { color: var(--gold-hi); position: relative; }
+
+.shot {
+  width: min(100% - 36px, 460px);
+  margin: 32px auto 0;
+  position: relative;
+  perspective: 900px;
+}
+.shot .tilt {
+  position: relative;
+  transition: transform .25s ease-out;
+  transform-style: preserve-3d;
+}
+.shot .tilt::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border: 2px solid var(--gold);
+  border-radius: 18px;
+  pointer-events: none;
+  z-index: 2;
+  animation: glow 2.4s ease-in-out infinite alternate;
+}
+@keyframes glow {
+  from { box-shadow: 0 0 6px rgba(72, 202, 228, .2); }
+  to { box-shadow: 0 0 32px rgba(255, 231, 160, .65); }
+}
+.shot .im {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #0E5A8A, #041C32);
+  position: relative;
+}
+.shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(var(--z, 1.03));
+  transition: transform .2s linear;
+}
+.photo-fallback {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  background: radial-gradient(circle at 50% 25%, #168AAD, #0A3D62 65%, #041C32 100%);
+  color: #fff;
+}
+.photo-fallback.show { display: flex; }
+.photo-fallback p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  margin-top: 12px;
+  color: var(--gold-hi);
+}
+
+.sp {
+  position: absolute;
+  z-index: 3;
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
+  background: var(--gold-hi);
+  clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+  animation: tw 1.4s ease-in-out infinite;
+}
+@keyframes tw {
+  0%, 100% { transform: scale(0) rotate(0); opacity: 0; }
+  50% { transform: scale(1.2) rotate(90deg); opacity: 1; }
+}
+.cap {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.38rem;
+  margin-top: 30px;
+  color: var(--gold-hi);
+  position: relative;
+}
+
+/* ---------- Closing Welcoming Sea Animals Section ---------- */
+.close {
+  padding: 56px 0 60px;
+  text-align: center;
+  background: linear-gradient(180deg, var(--paper-bright) 0%, #E4F5FA 100%);
+}
+.welcome-reef {
+  width: min(86vw, 380px);
+  margin: 0 auto;
+  animation: seaSwing 4.2s ease-in-out infinite;
+}
+.close h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.18rem, 4.4vw, 1.48rem);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--ocean-top);
+  margin-top: 22px;
+  line-height: 1.45;
+}
+.close .em {
+  display: block;
+  font-family: var(--script);
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  color: var(--kelp);
+  font-size: clamp(2.7rem, 9.5vw, 3.8rem);
+  line-height: 1.22;
+}
+.pulse-icon { display: inline-block; color: var(--coral); animation: beat .9s ease-in-out infinite; }
+.close .big {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.32rem;
+  max-width: 36ch;
+  margin: 12px auto 0;
+  color: var(--ink);
+}
+.bubble-tip {
+  display: inline-block;
+  margin-top: 26px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: rgba(0, 180, 216, .12);
+  color: var(--kelp);
+  font-size: .82rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+/* ---------- Responsive Tweaks ---------- */
+@media (min-width: 900px) and (max-height: 720px) { .mono { display: none; } }
+@media (max-width: 899px) {
+  .panel { height: auto; }
+  .panel-in { padding: 56px 24px; }
+}
+@media (max-width: 400px) {
+  .ticket { grid-template-columns: 94px 1fr; padding: 22px 10px; }
+  .num b { font-size: 3.8rem; }
+  .info { padding-left: 14px; }
+  .info .t { font-size: 1.35rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .inf path { stroke-dashoffset: 0; }
+  #fx { display: none; }
+}
+</style>
+</head>
+<body>
+<!-- Top Scroll Progress Indicator -->
+<div id="bar"></div>
+
+<!-- Opening Split Curtain Gate -->
+<div class="gate" id="gate" role="button" tabindex="0" aria-label="Open Riyaan's Under the Sea Birthday Invitation">
+  <div class="half l"></div>
+  <div class="half r"></div>
+  <div class="seal">
+    <div class="medal">
+      <!-- Ocean Crest Logo with Leaping Dolphin, Waves & Monogram R -->
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <linearGradient id="crestGold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#D4A243"/>
+            <stop offset="50%" stop-color="#FFE7A0"/>
+            <stop offset="100%" stop-color="#B88728"/>
+          </linearGradient>
+          <linearGradient id="crestSea" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#48CAE4"/>
+            <stop offset="55%" stop-color="#0A3D62"/>
+            <stop offset="100%" stop-color="#041C32"/>
+          </linearGradient>
+          <radialGradient id="crestHalo" cx="50%" cy="45%" r="55%">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="65%" stop-color="#E8F7FC"/>
+            <stop offset="100%" stop-color="#CBEBF5"/>
+          </radialGradient>
+        </defs>
+        <circle cx="100" cy="100" r="90" fill="none" stroke="url(#crestGold)" stroke-width="2.4" stroke-dasharray="4 4"/>
+        <circle cx="100" cy="100" r="78" fill="url(#crestHalo)" stroke="rgba(212,162,67,.42)" stroke-width="1.2"/>
+        <!-- Graceful Leaping Dolphin -->
+        <g transform="translate(52, 26) scale(0.56)">
+          <path d="M22,94 C36,34 114,10 158,48 C166,55 174,56 182,52 C177,64 166,70 154,68 C134,82 98,78 72,62 C55,74 40,94 30,114 C22,120 8,122 2,115 C12,106 18,100 22,94 Z" fill="url(#crestSea)"/>
+          <path d="M78,28 C84,10 100,10 104,26 Z" fill="#0A3D62"/>
+          <path d="M100,68 C108,86 98,95 88,85 Z" fill="#072B47"/>
+          <path d="M56,64 Q102,78 148,62" fill="none" stroke="#90E0EF" stroke-width="3.6" stroke-linecap="round" opacity=".75"/>
+          <circle cx="150" cy="49" r="3" fill="#FFFFFF"/>
+          <circle cx="151" cy="49" r="1.4" fill="#041C32"/>
+        </g>
+        <!-- Monogram R -->
+        <text x="100" y="128" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="56" font-weight="700" fill="#0A3D62">R</text>
+        <!-- Sculpted Ocean Wave Base -->
+        <path d="M36,142 Q68,128 100,140 T164,138 Q144,168 100,170 Q56,168 36,142 Z" fill="#0096C7" opacity=".24"/>
+        <path d="M40,144 Q70,132 100,143 T160,141" fill="none" stroke="#00B4D8" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M52,154 Q80,144 108,153 T148,151" fill="none" stroke="#D4A243" stroke-width="1.4" stroke-linecap="round" opacity=".85"/>
+        <!-- Starfish & Bubbles -->
+        <path d="M100,151 l2,4.4 4.8,.5 -3.6,3.2 1,4.8 -4.2,-2.5 -4.2,2.5 1,-4.8 -3.6,-3.2 4.8,-.5 z" fill="#FFE7A0" stroke="#B88728" stroke-width=".9"/>
+        <circle cx="52" cy="70" r="3.8" fill="#90E0EF" opacity=".85"/>
+        <circle cx="44" cy="56" r="2.2" fill="#FFE7A0"/>
+        <circle cx="150" cy="64" r="4" fill="#48CAE4" opacity=".8"/>
+        <circle cx="158" cy="50" r="2.2" fill="#90E0EF"/>
+      </svg>
+    </div>
+    <div class="tap">Tap to Dive In</div>
+  </div>
+</div>
+
+<!-- Full-Screen Swimming Sea Life & Huge Bubble Burst Canvas -->
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- Split-Card Page Shell -->
+<div class="shell">
+
+  <!-- Hero Cover Section -->
+  <section class="cover" id="top">
+    <div class="mandala" id="mandala" aria-hidden="true"></div>
+    <div class="strands" id="strands" aria-hidden="true"></div>
+    <div class="water-surface" aria-hidden="true">
+      <svg viewBox="0 0 1200 46" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="surfBack" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0A3D62" stop-opacity="0.34"/>
+            <stop offset="65%" stop-color="#00B4D8" stop-opacity="0.16"/>
+            <stop offset="100%" stop-color="#48CAE4" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="surfFront" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0096C7" stop-opacity="0.30"/>
+            <stop offset="70%" stop-color="#90E0EF" stop-opacity="0.14"/>
+            <stop offset="100%" stop-color="#E8F7FC" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,0 L1200,0 L1200,26 Q1050,38 900,24 T600,28 T300,22 T0,28 Z" fill="url(#surfBack)"/>
+        <path d="M0,0 L1200,0 L1200,18 Q1080,30 960,18 T720,22 T480,16 T240,22 T0,18 Z" fill="url(#surfFront)"/>
+        <path d="M0,18 Q120,28 240,22 T480,16 T720,22 T960,18 T1200,18" fill="none" stroke="rgba(255,255,255,0.68)" stroke-width="1.6"/>
+      </svg>
+    </div>
+
+    <div class="tam-pill an" style="--d:.1">
+      <span class="sep" aria-hidden="true">&#10022;</span>
+      <span><span class="num1">1<sup class="ord">st</sup></span>Birthday</span>
+      <span class="sep" aria-hidden="true">&#10022;</span>
+    </div>
+    <div class="eyebrow an" style="--d:.18">Under the Sea Celebration</div>
+    <p class="lead an" style="--d:.26">Dive in &amp; celebrate the special day of</p>
+
+    <h1 class="names">
+      <span class="nm" data-split="Riyaan B.N"></span>
+      <!-- Self-Drawing Ocean Wave & Scallop Shell Divider -->
+      <svg class="inf" viewBox="0 0 200 46" aria-hidden="true">
+        <path class="wave-draw" pathLength="1" d="M84,24 C66,24 54,10 38,14 C24,18 22,30 32,32 C40,34 45,27 40,22"/>
+        <path class="wave-draw" pathLength="1" d="M116,24 C134,24 146,10 162,14 C176,18 178,30 168,32 C160,34 155,27 160,22"/>
+        <g class="shell-crest">
+          <path d="M88,28 Q100,34 112,28 Q115,15 100,11 Q85,15 88,28 Z" fill="#FFF7E2" stroke="#D4A243" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M100,12 L100,30 M93,14 L96,30 M107,14 L104,30" stroke="#D4A243" stroke-width="1.1" opacity=".7"/>
+          <circle cx="100" cy="23" r="3" fill="#48CAE4" stroke="#0A3D62" stroke-width=".8"/>
+        </g>
+      </svg>
+    </h1>
+
+    <p class="date an" style="--d:1.0">20.01.2027, Wednesday</p>
+    <p class="invite an" style="--d:1.15">Together with our family, we are delighted to invite you to dive in and celebrate Riyaan's magical under-the-sea birthday!</p>
+  </section>
+
+  <!-- First Rolling Tidal Wave Marquee -->
+  <div class="ribbon" aria-hidden="true">
+    <div class="track">
+      <span>Riyaan's Birthday Splash 20.01.2027</span>
+      <span>Under the Sea Celebration</span>
+      <span>Dive Into the Fun</span>
+      <span>6:30 PM • Palmshore, Anna Nagar, Chennai</span>
+      <span>Riyaan's Birthday Splash 20.01.2027</span>
+      <span>Under the Sea Celebration</span>
+      <span>Dive Into the Fun</span>
+      <span>6:30 PM • Palmshore, Anna Nagar, Chennai</span>
+    </div>
+  </div>
+
+  <!-- Sticky Deep-Ocean Left Panel (Save the Date + Calendar + Countdown) -->
+  <aside class="panel" aria-label="Save the date">
+    <div class="panel-in">
+      <div>
+        <p class="pre">We're Making a</p>
+        <p class="forever">Splash!</p>
+      </div>
+
+      <div class="hr" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2l2.6 6.4L21 9.2l-4.8 4.4 1.4 6.6L12 16.8 6.4 20.2l1.4-6.6L3 9.2l6.4-.8z"/>
+        </svg>
+      </div>
+
+      <!-- Circular Sea-Crest Monogram Badge -->
+      <div class="mono" id="mono" title="Tap for a bubble splash!">
+        <svg viewBox="0 0 200 200" aria-label="Riyaan Ocean Crest">
+          <defs>
+            <linearGradient id="monoSea" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#48CAE4"/>
+              <stop offset="55%" stop-color="#0A3D62"/>
+              <stop offset="100%" stop-color="#041C32"/>
+            </linearGradient>
+          </defs>
+          <circle cx="100" cy="100" r="90" fill="none" stroke="#D4A243" stroke-width="2.4" stroke-dasharray="4 4"/>
+          <circle cx="100" cy="100" r="78" fill="#F3FAFC" stroke="rgba(212,162,67,.42)" stroke-width="1.2"/>
+          <g transform="translate(52, 26) scale(0.56)">
+            <path d="M22,94 C36,34 114,10 158,48 C166,55 174,56 182,52 C177,64 166,70 154,68 C134,82 98,78 72,62 C55,74 40,94 30,114 C22,120 8,122 2,115 C12,106 18,100 22,94 Z" fill="url(#monoSea)"/>
+            <path d="M78,28 C84,10 100,10 104,26 Z" fill="#0A3D62"/>
+            <path d="M100,68 C108,86 98,95 88,85 Z" fill="#072B47"/>
+            <path d="M56,64 Q102,78 148,62" fill="none" stroke="#90E0EF" stroke-width="3.6" stroke-linecap="round" opacity=".75"/>
+            <circle cx="150" cy="49" r="3" fill="#FFFFFF"/>
+            <circle cx="151" cy="49" r="1.4" fill="#041C32"/>
+          </g>
+          <text x="100" y="128" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="56" font-weight="700" fill="#0A3D62">R</text>
+          <path d="M36,142 Q68,128 100,140 T164,138 Q144,168 100,170 Q56,168 36,142 Z" fill="#0096C7" opacity=".24"/>
+          <path d="M40,144 Q70,132 100,143 T160,141" fill="none" stroke="#00B4D8" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M52,154 Q80,144 108,153 T148,151" fill="none" stroke="#D4A243" stroke-width="1.4" stroke-linecap="round" opacity=".85"/>
+          <path d="M100,151 l2,4.4 4.8,.5 -3.6,3.2 1,4.8 -4.2,-2.5 -4.2,2.5 1,-4.8 -3.6,-3.2 4.8,-.5 z" fill="#FFE7A0" stroke="#B88728" stroke-width=".9"/>
+        </svg>
+      </div>
+
+      <p class="std">Save the Date</p>
+
+      <div class="month">
+        <div class="mh">January 2027</div>
+        <div class="grid" id="grid"></div>
+      </div>
+
+      <p class="count" id="count">
+        <b id="cd-d">--</b> days <b id="cd-h">--</b> hrs <b id="cd-m">--</b> min <b id="cd-s">--</b> sec
+        <small id="count-note">until the birthday splash</small>
+      </p>
+    </div>
+  </aside>
+
+  <!-- Birthday Note & Swinging Sea Animals Illustration -->
+  <section class="note">
+    <div class="wrap">
+      <h2 class="rv" id="hey">Hi everyone,</h2>
+      <p class="big rv d1">It's Riyaan's Birthday!</p>
+      <p class="rv d1">Pack your brightest smiles and dive into an enchanted underwater world as we celebrate <strong>Riyaan B.N</strong> on <strong>Wednesday, 20 January 2027, from 6:30 PM onwards</strong> at <strong>Palmshore, Anna Nagar</strong>, Chennai.</p>
+      <p class="rv d2">An evening overflowing with ocean magic, sweet cake, shimmering bubbles, laughter, and joyful memories awaits—and it won't be the same without you!</p>
+      <p class="sign rv d3">With oceans of love, Riyaan B.N &amp; Family</p>
+
+      <!-- Polished Ocean Wave, Pearl Shell & Leaping Dolphin Keepsake Crest -->
+      <div class="ocean-crest rv" aria-label="Leaping dolphin over sculpted ocean waves, coral reef, and glowing pearl shell">
+        <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="crestSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#CAF0F8" stop-opacity=".45"/>
+              <stop offset="100%" stop-color="#48CAE4" stop-opacity=".06"/>
+            </linearGradient>
+            <linearGradient id="crestDol" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#00B4D8"/>
+              <stop offset="55%" stop-color="#0A3D62"/>
+              <stop offset="100%" stop-color="#041C32"/>
+            </linearGradient>
+            <linearGradient id="crestWaveA" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#48CAE4" stop-opacity=".3"/>
+              <stop offset="50%" stop-color="#0096C7" stop-opacity=".85"/>
+              <stop offset="100%" stop-color="#48CAE4" stop-opacity=".3"/>
+            </linearGradient>
+            <linearGradient id="crestWaveB" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#0E7490" stop-opacity=".18"/>
+              <stop offset="50%" stop-color="#0A3D62" stop-opacity=".95"/>
+              <stop offset="100%" stop-color="#0E7490" stop-opacity=".18"/>
+            </linearGradient>
+            <linearGradient id="crestGoldArc" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#D4A243" stop-opacity=".1"/>
+              <stop offset="50%" stop-color="#D4A243" stop-opacity=".85"/>
+              <stop offset="100%" stop-color="#D4A243" stop-opacity=".1"/>
+            </linearGradient>
+            <radialGradient id="pearlOrbGlow" cx="35%" cy="32%" r="65%">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="65%" stop-color="#FFF7E2"/>
+              <stop offset="100%" stop-color="#D4A243"/>
+            </radialGradient>
+          </defs>
+
+          <!-- Soft Pearl-Aqua Halo Backdrop -->
+          <path d="M90,156 A150,130 0 0,1 390,156 Z" fill="url(#crestSky)"/>
+          <path d="M104,154 A136,118 0 0,1 376,154" fill="none" stroke="url(#crestGoldArc)" stroke-width="1.3" stroke-dasharray="4 5"/>
+
+          <!-- Delicate Left & Right Coral Fan Branches -->
+          <g opacity=".82">
+            <path d="M96,162 C90,138 74,126 66,112 M86,136 C96,126 98,116 96,106 M78,128 C66,126 58,122 54,116" fill="none" stroke="#FF6B81" stroke-width="4" stroke-linecap="round"/>
+            <path d="M116,164 C112,146 118,132 112,118 M114,142 C106,136 102,130 102,124" fill="none" stroke="#48CAE4" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M384,162 C390,138 406,126 414,112 M394,136 C384,126 382,116 384,106 M402,128 C414,126 422,122 426,116" fill="none" stroke="#FF6B81" stroke-width="4" stroke-linecap="round"/>
+            <path d="M364,164 C368,146 362,132 368,118 M366,142 C374,136 378,130 378,124" fill="none" stroke="#48CAE4" stroke-width="3.2" stroke-linecap="round"/>
+          </g>
+
+          <!-- Graceful Leaping Dolphin Silhouette -->
+          <g transform="translate(154, 42)">
+            <path d="M22,94 C36,34 114,10 158,48 C166,55 174,56 182,52 C177,64 166,70 154,68 C134,82 98,78 72,62 C55,74 40,94 30,114 C22,120 8,122 2,115 C12,106 18,100 22,94 Z" fill="url(#crestDol)"/>
+            <!-- Dorsal & Pectoral Fins -->
+            <path d="M78,28 C84,10 100,10 104,26 Z" fill="#0A3D62"/>
+            <path d="M100,68 C108,86 98,95 88,85 Z" fill="#072B47"/>
+            <!-- Soft Belly Highlight -->
+            <path d="M56,64 Q102,78 148,62" fill="none" stroke="#90E0EF" stroke-width="3.5" stroke-linecap="round" opacity=".7"/>
+            <circle cx="150" cy="49" r="2.6" fill="#FFFFFF"/>
+            <circle cx="150.8" cy="49" r="1.2" fill="#041C32"/>
+          </g>
+
+          <!-- Layered Curling Ocean Waves -->
+          <path d="M40,162 C95,138 155,172 240,150 C325,128 385,168 440,152 C405,176 320,186 240,182 C160,178 85,176 40,162 Z" fill="url(#crestWaveA)"/>
+          <path d="M54,170 C120,148 180,180 245,162 C310,144 375,174 426,162 C382,190 310,196 240,194 C168,192 98,188 54,170 Z" fill="url(#crestWaveB)"/>
+          <path d="M68,164 C128,146 184,174 245,158 C306,142 368,170 416,158" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".78"/>
+          <path d="M108,178 C168,166 210,184 268,172 C320,162 360,176 392,172" fill="none" stroke="#FFE7A0" stroke-width="1.3" stroke-linecap="round" opacity=".7"/>
+
+          <!-- Scallop Shell & Luminous Pearl Centerpiece -->
+          <g transform="translate(218, 148)">
+            <path d="M4,24 Q22,34 40,24 Q44,8 22,2 Q0,8 4,24 Z" fill="#FFF8E7" stroke="#D4A243" stroke-width="1.6"/>
+            <path d="M22,3 L22,26 M13,6 L17,26 M31,6 L27,26" stroke="#D4A243" stroke-width="1" opacity=".65"/>
+            <circle cx="22" cy="17" r="5" fill="url(#pearlOrbGlow)" stroke="#B88728" stroke-width=".9"/>
+            <circle cx="20.4" cy="15.4" r="1.4" fill="#FFFFFF"/>
+          </g>
+
+          <!-- Golden Starfish & Shimmering Bubbles -->
+          <path d="M168,165 l2.6,5.8 6.4,.6 -4.8,4.3 1.4,6.4 -5.6,-3.3 -5.6,3.3 1.4,-6.4 -4.8,-4.3 6.4,-.6 z" fill="#FFE7A0" stroke="#D4A243" stroke-width="1"/>
+          <path d="M312,163 l2.2,5 5.6,.5 -4.2,3.7 1.2,5.6 -4.8,-2.9 -4.8,2.9 1.2,-5.6 -4.2,-3.7 5.6,-.5 z" fill="#FF9EB5" stroke="#FF6B81" stroke-width=".9"/>
+          <circle cx="144" cy="76" r="5" fill="rgba(144,224,239,.45)" stroke="#48CAE4" stroke-width="1.2"/>
+          <circle cx="132" cy="58" r="3" fill="#FFE7A0" opacity=".85"/>
+          <circle cx="344" cy="64" r="5.5" fill="rgba(144,224,239,.45)" stroke="#48CAE4" stroke-width="1.2"/>
+          <circle cx="358" cy="48" r="3" fill="#FFFFFF" opacity=".9"/>
+          <!-- 4-Point Sparkles -->
+          <path d="M240,24 Q241,30 247,31 Q241,32 240,38 Q239,32 233,31 Q239,30 240,24 Z" fill="#D4A243"/>
+          <path d="M120,94 Q120.8,98 125,98.8 Q120.8,99.6 120,104 Q119.2,99.6 115,98.8 Q119.2,98 120,94 Z" fill="#00B4D8" opacity=".8"/>
+          <path d="M356,96 Q356.8,100 361,100.8 Q356.8,101.6 356,106 Q355.2,101.6 351,100.8 Q355.2,100 356,96 Z" fill="#D4A243" opacity=".85"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event Date & Venue Ticket Section -->
+  <section class="events" id="events">
+    <div class="wrap">
+      <div class="head rv">
+        <h2>The Big Splash</h2>
+        <span class="label">Tap for directions</span>
+      </div>
+
+      <article class="ticket rv">
+        <div class="num">
+          <b class="gold-text" data-n="20">20</b>
+          <span>Jan 2027</span>
+          <em>Wednesday</em>
+        </div>
+        <div class="info">
+          <h3>Birthday Celebration</h3>
+          <p class="t">6:30 PM Onwards</p>
+          <p class="v">
+            Palmshore, Anna Nagar
+            <small>14/4, AA Block 3rd Main Rd, AB Block, Anna Nagar, Chennai, Tamil Nadu 600040</small>
+            <small class="landmark"><strong>Landmark:</strong> Opposite to GRT Jewellers</small>
+          </p>
+          <div class="actions">
+            <a class="btn solid" href="https://maps.app.goo.gl/ST97JvYH883cyNHx9" target="_blank" rel="noopener">Directions</a>
+            <a class="btn" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Riyaan%20B.N%27s%201st%20Birthday%20Celebration&amp;dates=20270120T130000Z/20270120T160000Z&amp;location=Palmshore%2C%20Anna%20Nagar%2C%2014%2F4%2C%20AA%20Block%203rd%20Main%20Rd%2C%20AB%20Block%2C%20Anna%20Nagar%2C%20Chennai%2C%20Tamil%20Nadu%20600040&amp;details=Join%20us%20for%20Riyaan%20B.N%27s%20Under%20the%20Sea%201st%20Birthday%20Celebration!" target="_blank" rel="noopener">Add to calendar</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Second Reverse-Tilted Marquee Ribbon -->
+  <div class="ribbon rev" aria-hidden="true">
+    <div class="track">
+      <span>Ocean of Wishes for Riyaan</span>
+      <span>Save the Date 20.01.2027</span>
+      <span>Cake, Bubbles &amp; Smiles</span>
+      <span>Come Make a Splash</span>
+      <span>Ocean of Wishes for Riyaan</span>
+      <span>Save the Date 20.01.2027</span>
+      <span>Cake, Bubbles &amp; Smiles</span>
+      <span>Come Make a Splash</span>
+    </div>
+  </div>
+
+  <!-- Featured Underwater Photo Showcase -->
+  <section class="photo" id="photo">
+    <div class="wrap">
+      <div class="label rv">The Birthday Star</div>
+      <h2 class="rv d1">Making Waves</h2>
+    </div>
+
+    <figure class="shot rv d2" id="shot">
+      <div class="tilt" id="tilt">
+        <div class="im">
+          <img id="shotimg" src="Gemini_Generated_Image_c7sr0lc7sr0lc7sr.png" alt="Riyaan smiling while sitting on a dolphin underwater surrounded by sea turtles, jellyfish, and tropical fish" decoding="async">
+          <div class="photo-fallback" id="photoFallback">
+            <svg viewBox="0 0 220 180" width="170" aria-hidden="true">
+              <circle cx="110" cy="70" r="46" fill="rgba(255,231,160,.18)" stroke="#FFE7A0" stroke-width="2" stroke-dasharray="4 4"/>
+              <path d="M36 122 C60 80, 140 70, 184 102 C192 108, 198 106, 206 102 C198 114, 186 122, 170 122 C144 134, 108 130, 84 116 C66 124, 52 138, 42 150 C34 156, 22 156, 16 150 C24 140, 30 132, 36 122 Z" fill="#48CAE4"/>
+              <circle cx="172" cy="100" r="3" fill="#fff"/>
+              <text x="110" y="78" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#FFE7A0">Riyaan B.N</text>
+            </svg>
+            <p>Unable to load Riyaan's photo.</p>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+    <p class="cap rv">Little Riyaan riding the waves into a brand new year!</p>
+  </section>
+
+  <!-- Closing Welcoming Sea Animals Section -->
+  <section class="close">
+    <div class="wrap">
+      <!-- Welcoming Underwater Reef & Sea Animals SVG -->
+      <div class="welcome-reef rv" aria-label="Welcoming sea animals over a coral reef">
+        <svg viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg">
+          <!-- Coral Reef Base -->
+          <path d="M30 236 Q120 206 210 226 Q300 244 390 228 L390 254 L30 254 Z" fill="#BCE7F2" opacity=".7"/>
+          <path d="M62 234 C54 202, 42 192, 54 176 C64 188, 66 202, 74 234" fill="#FF6B81"/>
+          <path d="M342 234 C350 200, 368 188, 354 170 C342 184, 340 200, 330 234" fill="#F4A261"/>
+          <path d="M112 232 Q104 204 118 184 Q128 202 122 232" fill="#2A9D8F"/>
+          <path d="M292 232 Q302 200 286 180 Q276 200 282 232" fill="#2A9D8F"/>
+
+          <!-- Cheerful Waving Octopus -->
+          <g transform="translate(158, 122)">
+            <circle cx="52" cy="36" r="32" fill="#FF6B81"/>
+            <!-- Waving Tentacles -->
+            <path d="M26 56 Q6 42 12 24" stroke="#FF6B81" stroke-width="10" stroke-linecap="round" fill="none"/>
+            <path d="M78 56 Q98 40 94 22" stroke="#FF6B81" stroke-width="10" stroke-linecap="round" fill="none"/>
+            <path d="M34 64 Q24 88 14 84" stroke="#FF6B81" stroke-width="9" stroke-linecap="round" fill="none"/>
+            <path d="M52 66 Q52 92 60 92" stroke="#FF6B81" stroke-width="9" stroke-linecap="round" fill="none"/>
+            <path d="M70 64 Q80 88 90 84" stroke="#FF6B81" stroke-width="9" stroke-linecap="round" fill="none"/>
+            <!-- Eyes & Smile -->
+            <circle cx="40" cy="32" r="5" fill="#fff"/>
+            <circle cx="64" cy="32" r="5" fill="#fff"/>
+            <circle cx="41" cy="32" r="2.5" fill="#041C32"/>
+            <circle cx="65" cy="32" r="2.5" fill="#041C32"/>
+            <path d="M42 46 Q52 55 62 46" stroke="#fff" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+          </g>
+
+          <!-- Leaping Dolphin Left -->
+          <g transform="translate(26, 44) scale(0.62)">
+            <path d="M18 90 C38 30, 128 16, 178 58 C192 70, 204 68, 214 64 C206 78, 192 86, 174 86 C148 98, 108 92, 82 76 C64 86, 46 104, 34 122 C28 130, 14 134, 4 128 C14 116, 18 104, 18 90 Z" fill="#00B4D8"/>
+            <circle cx="166" cy="58" r="4" fill="#fff"/>
+          </g>
+
+          <!-- Waving Turtle Right -->
+          <g transform="translate(274, 46) scale(0.85)">
+            <ellipse cx="64" cy="60" rx="34" ry="22" fill="#2A9D8F"/>
+            <circle cx="24" cy="56" r="11" fill="#74C69D"/>
+            <circle cx="20" cy="54" r="2.2" fill="#041C32"/>
+            <path d="M46 74 Q32 90 42 98 Q54 88 58 76" fill="#52B788"/>
+            <path d="M76 76 Q88 92 98 86" stroke="#52B788" stroke-width="8" stroke-linecap="round" fill="none"/>
+          </g>
+
+          <!-- Little Tropical Fish & Bubbles -->
+          <ellipse cx="212" cy="58" rx="18" ry="11" fill="#FFD166"/>
+          <path d="M228 58 L240 48 L240 68 Z" fill="#FFD166"/>
+          <circle cx="202" cy="56" r="2" fill="#041C32"/>
+          <circle cx="178" cy="40" r="5" fill="#48CAE4" opacity=".7"/>
+          <circle cx="168" cy="24" r="3" fill="#90E0EF"/>
+          <circle cx="252" cy="36" r="4" fill="#48CAE4" opacity=".65"/>
+        </svg>
+      </div>
+
+      <h2 class="rv d1">
+        We can't wait to celebrate with you
+        <span class="em">See you under the sea! <span class="pulse-icon" aria-hidden="true">&#10022;</span></span>
+      </h2>
+      <p class="big rv d2">Bring your biggest smiles and join us for an unforgettable underwater birthday evening!</p>
+      <div class="bubble-tip rv d3">Tip: Tap or click anywhere to release a huge wave of bubbles!</div>
+    </div>
+  </section>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+(function () {
+  var doc = document.documentElement;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function $(id) { return document.getElementById(id); }
+
+  /* =========================================================================
+     1. FULL-SCREEN UNDERWATER CANVAS: SWIMMING SEA LIFE + HUGE BUBBLE BURSTS
+     ========================================================================= */
+  var cv = $('fx');
+  var cx = cv.getContext('2d');
+  var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+  var bubbles = [];
+  var creatures = [];
+
+  function resizeCanvas() {
+    W = window.innerWidth;
+    H = window.innerHeight;
+    cv.width = W * dpr;
+    cv.height = H * dpr;
+    cx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  /* Spawn an ambient bubble rising softly from the bottom */
+  function createAmbientBubble(init) {
+    return {
+      ambient: true,
+      x: Math.random() * W,
+      y: init ? Math.random() * H : H + 10 + Math.random() * 40,
+      vx: 0,
+      vy: -(0.72 + Math.random() * 0.48),
+      r: 3 + Math.random() * 7,
+      wobble: Math.random() * 6.28,
+      wobbleSpeed: 0.022 + Math.random() * 0.018,
+      amp: 0.35 + Math.random() * 0.45,
+      alpha: 0.25 + Math.random() * 0.35,
+      hue: 185 + Math.random() * 35
+    };
+  }
+
+  /* Spawn a HUGE dense burst of iridescent bubbles on click/tap */
+  function burstBubbles(x, y, count) {
+    if (reduce) return;
+    var n = count || (48 + Math.floor(Math.random() * 18)); // 48–65 bubbles!
+    for (var i = 0; i < n; i++) {
+      var angle = Math.random() * Math.PI * 2;
+      var speed = 1.2 + Math.random() * 6.8;
+      var radius = 4 + Math.random() * 18;
+      bubbles.push({
+        ambient: false,
+        x: x + (Math.random() - 0.5) * 26,
+        y: y + (Math.random() - 0.5) * 26,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed - (2.2 + Math.random() * 3.8),
+        r: radius,
+        wobble: Math.random() * 6.28,
+        wobbleSpeed: 0.05 + Math.random() * 0.06,
+        amp: 0.8 + Math.random() * 1.4,
+        alpha: 0.88,
+        life: 85 + Math.random() * 65,
+        age: 0,
+        hue: 175 + Math.random() * 65
+      });
+    }
+    if (bubbles.length > 340) {
+      bubbles.splice(ambientCount, bubbles.length - 340);
+    }
+  }
+
+  /* Create swimming sea creatures (clownfish, yellow tang, blue fish, sea turtle, jellyfish) */
+  function createCreature(init) {
+    var types = ['clown', 'tang', 'blue', 'turtle', 'jelly'];
+    var type = types[Math.floor(Math.random() * types.length)];
+    var dir = Math.random() < 0.5 ? 1 : -1;
+    var scale = type === 'turtle' ? (0.75 + Math.random() * 0.45)
+              : type === 'jelly'  ? (0.65 + Math.random() * 0.45)
+              : (0.55 + Math.random() * 0.65);
+
+    if (type === 'jelly') {
+      return {
+        type: 'jelly',
+        x: Math.random() * W,
+        y: init ? Math.random() * H : H + 50,
+        vx: (Math.random() - 0.5) * 0.35,
+        vy: -(0.45 + Math.random() * 0.55),
+        scale: scale,
+        phase: Math.random() * 6.28,
+        alpha: 0.48 + Math.random() * 0.25,
+        color: Math.random() < 0.5 ? '#FF9EB5' : '#90E0EF'
+      };
+    }
+
+    return {
+      type: type,
+      dir: dir,
+      x: init ? Math.random() * W : (dir === 1 ? -70 : W + 70),
+      y: 60 + Math.random() * (H - 120),
+      speed: (type === 'turtle' ? 0.65 : 0.95) + Math.random() * 0.35,
+      scale: scale,
+      phase: Math.random() * 6.28,
+      bobAmp: 0.28 + Math.random() * 0.22,
+      alpha: 0.55 + Math.random() * 0.3
+    };
+  }
+
+  var ambientCount = W < 600 ? 18 : 30;
+  var creatureCount = W < 600 ? 9 : 15;
+  if (!reduce) {
+    for (var i = 0; i < ambientCount; i++) bubbles.push(createAmbientBubble(true));
+    for (var j = 0; j < creatureCount; j++) creatures.push(createCreature(true));
+  }
+
+  function drawFish(c) {
+    var wag = Math.sin(c.phase * 2.2) * 5;
+    cx.save();
+    cx.translate(c.x, c.y);
+    cx.scale(c.dir * c.scale, c.scale);
+    cx.globalAlpha = c.alpha;
+
+    if (c.type === 'clown') {
+      // Tail
+      cx.fillStyle = '#FF7B00';
+      cx.beginPath();
+      cx.moveTo(-16, 0);
+      cx.lineTo(-30, -10 + wag * 0.6);
+      cx.lineTo(-30, 10 + wag * 0.6);
+      cx.closePath();
+      cx.fill();
+      // Body
+      cx.beginPath();
+      cx.ellipse(0, 0, 20, 11, 0, 0, Math.PI * 2);
+      cx.fill();
+      // White stripes
+      cx.strokeStyle = '#FFFFFF';
+      cx.lineWidth = 3.5;
+      cx.beginPath();
+      cx.moveTo(-6, -10); cx.quadraticCurveTo(-2, 0, -6, 10);
+      cx.moveTo(6, -9); cx.quadraticCurveTo(9, 0, 6, 9);
+      cx.stroke();
+      // Eye
+      cx.fillStyle = '#041C32';
+      cx.beginPath(); cx.arc(11, -2, 2.2, 0, Math.PI * 2); cx.fill();
+    } else if (c.type === 'tang') {
+      cx.fillStyle = '#FFD166';
+      cx.beginPath();
+      cx.moveTo(-14, 0);
+      cx.lineTo(-27, -11 + wag * 0.6);
+      cx.lineTo(-27, 11 + wag * 0.6);
+      cx.closePath();
+      cx.fill();
+      cx.beginPath();
+      cx.ellipse(0, 0, 17, 13, 0, 0, Math.PI * 2);
+      cx.fill();
+      cx.fillStyle = '#041C32';
+      cx.beginPath(); cx.arc(9, -3, 2, 0, Math.PI * 2); cx.fill();
+    } else if (c.type === 'blue') {
+      cx.fillStyle = '#00B4D8';
+      cx.beginPath();
+      cx.moveTo(-14, 0);
+      cx.lineTo(-26, -8 + wag * 0.5);
+      cx.lineTo(-26, 8 + wag * 0.5);
+      cx.closePath();
+      cx.fill();
+      cx.beginPath();
+      cx.ellipse(0, 0, 18, 9, 0, 0, Math.PI * 2);
+      cx.fill();
+      cx.fillStyle = '#FFE7A0';
+      cx.beginPath(); cx.ellipse(-2, 0, 7, 3, 0, 0, Math.PI * 2); cx.fill();
+      cx.fillStyle = '#041C32';
+      cx.beginPath(); cx.arc(10, -2, 2, 0, Math.PI * 2); cx.fill();
+    } else if (c.type === 'turtle') {
+      var flap = Math.sin(c.phase * 1.4) * 6;
+      // Flippers
+      cx.fillStyle = '#52B788';
+      cx.beginPath(); cx.ellipse(6, 12 + flap * 0.4, 9, 4, 0.6, 0, Math.PI * 2); cx.fill();
+      cx.beginPath(); cx.ellipse(-10, 10 - flap * 0.3, 7, 3.5, -0.5, 0, Math.PI * 2); cx.fill();
+      // Head
+      cx.beginPath(); cx.arc(24, -1, 7, 0, Math.PI * 2); cx.fill();
+      cx.fillStyle = '#041C32';
+      cx.beginPath(); cx.arc(26, -2.5, 1.5, 0, Math.PI * 2); cx.fill();
+      // Shell
+      cx.fillStyle = '#2A9D8F';
+      cx.beginPath(); cx.ellipse(0, 0, 20, 13, 0, 0, Math.PI * 2); cx.fill();
+      cx.strokeStyle = '#B7E4C7';
+      cx.lineWidth = 1.4;
+      cx.beginPath(); cx.ellipse(0, 0, 12, 7, 0, 0, Math.PI * 2); cx.stroke();
+    } else if (c.type === 'jelly') {
+      var pulse = Math.sin(c.phase * 1.6) * 2.5;
+      cx.fillStyle = c.color;
+      cx.beginPath();
+      cx.arc(0, 0, 14 + pulse * 0.4, Math.PI, 0);
+      cx.quadraticCurveTo(14, 6, 0, 4);
+      cx.quadraticCurveTo(-14, 6, -14 - pulse * 0.4, 0);
+      cx.fill();
+      cx.strokeStyle = c.color;
+      cx.lineWidth = 1.8;
+      for (var t = -8; t <= 8; t += 4) {
+        cx.beginPath();
+        cx.moveTo(t, 4);
+        cx.quadraticCurveTo(t + Math.sin(c.phase + t) * 4, 16, t, 28);
+        cx.stroke();
+      }
+    }
+    cx.restore();
+  }
+
+  function drawBubble(b) {
+    cx.save();
+    cx.translate(b.x, b.y);
+    cx.globalAlpha = b.alpha;
+
+    // Translucent iridescent body
+    var g = cx.createRadialGradient(-b.r * 0.3, -b.r * 0.3, b.r * 0.1, 0, 0, b.r);
+    g.addColorStop(0, 'rgba(255,255,255,0.82)');
+    g.addColorStop(0.35, 'hsla(' + b.hue + ', 92%, 78%, 0.25)');
+    g.addColorStop(0.85, 'hsla(' + (b.hue + 40) + ', 95%, 72%, 0.16)');
+    g.addColorStop(1, 'rgba(255,255,255,0.68)');
+
+    cx.fillStyle = g;
+    cx.beginPath();
+    cx.arc(0, 0, b.r, 0, Math.PI * 2);
+    cx.fill();
+
+    // Subtle shimmering rim
+    cx.strokeStyle = 'hsla(' + b.hue + ', 100%, 88%, 0.72)';
+    cx.lineWidth = b.r > 10 ? 1.5 : 1;
+    cx.stroke();
+
+    // Specular highlight dot
+    cx.fillStyle = 'rgba(255,255,255,0.92)';
+    cx.beginPath();
+    cx.arc(-b.r * 0.34, -b.r * 0.34, Math.max(1.2, b.r * 0.22), 0, Math.PI * 2);
+    cx.fill();
+
+    cx.restore();
+  }
+
+  var running = true, rafId = 0, lastTs = 0;
+  function startAnim() {
+    if (reduce || !running || rafId) return;
+    lastTs = 0;
+    rafId = requestAnimationFrame(animate);
+  }
+  function stopAnim() {
+    if (rafId) {
+      cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+    lastTs = 0;
+  }
+  function animate(ts) {
+    rafId = 0;
+    if (!running) return;
+    var dt = lastTs ? Math.min((ts - lastTs) / 16.667, 2.5) : 1;
+    lastTs = ts;
+    cx.clearRect(0, 0, W, H);
+
+    // Update & draw swimming sea creatures (delta-time normalized for steady speed)
+    for (var j = 0; j < creatures.length; j++) {
+      var c = creatures[j];
+      c.phase += 0.055 * dt;
+      if (c.type === 'jelly') {
+        c.x += (c.vx + Math.sin(c.phase * 0.7) * 0.35) * dt;
+        c.y += c.vy * dt;
+        if (c.y < -50) creatures[j] = createCreature(false);
+      } else {
+        c.x += c.dir * c.speed * dt;
+        c.y += Math.sin(c.phase) * c.bobAmp * dt;
+        if ((c.dir === 1 && c.x > W + 80) || (c.dir === -1 && c.x < -80)) {
+          creatures[j] = createCreature(false);
+        }
+      }
+      drawFish(c);
+    }
+
+    // Update & draw bubbles (delta-time normalized for steady speed)
+    var drag = Math.pow(0.96, dt);
+    for (var i = bubbles.length - 1; i >= 0; i--) {
+      var b = bubbles[i];
+      b.wobble += b.wobbleSpeed * dt;
+      if (b.ambient) {
+        b.y += b.vy * dt;
+        b.x += Math.sin(b.wobble) * b.amp * dt;
+        if (b.y < -25) {
+          bubbles[i] = createAmbientBubble(false);
+          continue;
+        }
+      } else {
+        b.vx *= drag;
+        b.vy = Math.max(b.vy - 0.08 * dt, -7.5);
+        b.x += (b.vx + Math.sin(b.wobble) * b.amp) * dt;
+        b.y += b.vy * dt;
+        b.age += dt;
+        if (b.age > b.life || b.y < -35) {
+          bubbles.splice(i, 1);
+          continue;
+        }
+        b.alpha = Math.min(0.88, (b.life - b.age) / 28);
+      }
+      drawBubble(b);
+    }
+
+    rafId = requestAnimationFrame(animate);
+  }
+  startAnim();
+  document.addEventListener('visibilitychange', function () {
+    running = !document.hidden;
+    if (running) startAnim(); else stopAnim();
+  });
+
+  /* HUGE bubble burst when clicking/tapping anywhere on the page */
+  document.addEventListener('pointerdown', function (e) {
+    if (e.target.closest && e.target.closest('.gate')) return;
+    burstBubbles(e.clientX, e.clientY, 56);
+  }, { passive: true });
+
+  /* =========================================================================
+     2. OPENING SPLIT CURTAIN GATE
+     ========================================================================= */
+  var gate = $('gate'), opened = false;
+  function openGate() {
+    if (opened) return;
+    opened = true;
+    gate.classList.add('open');
+    doc.classList.add('go');
+    setTimeout(function () { gate.style.display = 'none'; }, 950);
+    setTimeout(function () { burstBubbles(W / 2, H * 0.48, 72); }, 320);
+  }
+  if (reduce) {
+    gate.style.display = 'none';
+    opened = true;
+    doc.classList.add('go');
+  } else {
+    gate.addEventListener('click', openGate);
+    gate.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGate(); }
+    });
+    setTimeout(openGate, 3600);
+  }
+
+  /* Optional personalized greeting via ?to=Name */
+  try {
+    var nm = new URLSearchParams(location.search).get('to');
+    if (nm) {
+      nm = nm.replace(/[^A-Za-z0-9 .'-]/g, '').slice(0, 40).trim();
+      if (nm) $('hey').textContent = 'Hi ' + nm + ',';
+    }
+  } catch (e) {}
+
+  /* =========================================================================
+     3. LETTER-BY-LETTER POPPING NAME ANIMATION
+     ========================================================================= */
+  [].forEach.call(document.querySelectorAll('[data-split]'), function (el) {
+    var t = el.getAttribute('data-split'), h = '';
+    for (var i = 0; i < t.length; i++) {
+      h += t[i] === ' '
+        ? ' '
+        : '<span class="ch" aria-hidden="true" style="--i:' + i + '">' + t[i] + '</span>';
+    }
+    el.innerHTML = h;
+    el.setAttribute('aria-label', t);
+  });
+
+  /* =========================================================================
+     4. ROTATING OCEAN COMPASS, SAND-DOLLAR & WATER RIPPLE BACKDROP
+     ========================================================================= */
+  (function buildMandala() {
+    function innerSea() {
+      var s = '<svg viewBox="-100 -100 200 200">';
+      // Concentric water ripple rings
+      s += '<circle cx="0" cy="0" r="24" stroke="rgba(0,180,216,0.34)" stroke-width="0.9" fill="rgba(72,202,228,0.06)"/>';
+      s += '<circle cx="0" cy="0" r="46" stroke="rgba(212,162,67,0.45)" stroke-width="0.8" stroke-dasharray="3 4"/>';
+      s += '<circle cx="0" cy="0" r="64" stroke="rgba(0,180,216,0.32)" stroke-width="1" stroke-dasharray="6 4"/>';
+      // 5-petal natural Sand-Dollar star core
+      for (var p = 0; p < 5; p++) {
+        s += '<ellipse cx="0" cy="-28" rx="6.2" ry="15" fill="rgba(72,202,228,0.12)" stroke="rgba(212,162,67,0.58)" stroke-width="0.9" transform="rotate(' + (p * 72) + ')"/>';
+      }
+      // 8-point Nautical Compass / Ship's Wheel rays
+      for (var c = 0; c < 8; c++) {
+        var isMain = c % 2 === 0;
+        var rEnd = isMain ? 62 : 52;
+        s += '<line x1="0" y1="-16" x2="0" y2="-' + rEnd + '" stroke="' + (isMain ? 'rgba(212,162,67,0.58)' : 'rgba(0,180,216,0.45)') + '" stroke-width="' + (isMain ? '1.1' : '0.8') + '" transform="rotate(' + (c * 45) + ')"/>';
+        s += '<circle cx="0" cy="-' + (rEnd + 3) + '" r="' + (isMain ? '2.4' : '1.7') + '" fill="rgba(72,202,228,0.22)" stroke="rgba(212,162,67,0.65)" stroke-width="0.8" transform="rotate(' + (c * 45) + ')"/>';
+      }
+      return s + '</svg>';
+    }
+
+    function outerSea() {
+      var s = '<svg viewBox="-100 -100 200 200">';
+      s += '<circle cx="0" cy="0" r="76" stroke="rgba(0,180,216,0.30)" stroke-width="0.9"/>';
+      s += '<circle cx="0" cy="0" r="93" stroke="rgba(212,162,67,0.38)" stroke-width="0.8" stroke-dasharray="2 5"/>';
+      // 12 Scallop Shell crest arches + orbiting ocean bubbles
+      for (var i = 0; i < 12; i++) {
+        var ang = i * 30;
+        s += '<path d="M-11,-75 Q0,-93 11,-75" fill="rgba(72,202,228,0.10)" stroke="rgba(212,162,67,0.52)" stroke-width="0.9" transform="rotate(' + ang + ')"/>';
+        s += '<path d="M-5,-75 Q0,-86 5,-75" fill="none" stroke="rgba(0,180,216,0.42)" stroke-width="0.7" transform="rotate(' + ang + ')"/>';
+        s += '<circle cx="0" cy="-93" r="' + (i % 2 === 0 ? '2.6' : '1.8') + '" fill="rgba(144,224,239,0.45)" stroke="rgba(0,180,216,0.55)" stroke-width="0.7" transform="rotate(' + (ang + 15) + ')"/>';
+      }
+      return s + '</svg>';
+    }
+
+    $('mandala').innerHTML =
+      '<div class="a" style="position:absolute;inset:0">' + innerSea() + '</div>' +
+      '<div class="b" style="position:absolute;inset:0">' + outerSea() + '</div>';
+  })();
+
+  /* =========================================================================
+     5. INTERACTIVE DRAPED PEARL & SEAFOAM GARLAND SWAGS
+     ========================================================================= */
+  var strandsEl = $('strands'), strandList = [];
+
+  function qPt(x0, y0, cx, cy, x1, y1, u) {
+    var m = 1 - u;
+    return {
+      x: m * m * x0 + 2 * m * u * cx + u * u * x1,
+      y: m * m * y0 + 2 * m * u * cy + u * u * y1
+    };
+  }
+
+  function pearlOrb(x, y, r, isAqua) {
+    var fill = isAqua ? 'url(#aquaGem)' : 'url(#pearlGem)';
+    var stroke = isAqua ? 'rgba(14,116,144,0.45)' : 'rgba(184,135,40,0.65)';
+    return '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + r.toFixed(1) + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="0.9"/>' +
+      '<circle cx="' + (x - r * 0.32).toFixed(1) + '" cy="' + (y - r * 0.32).toFixed(1) + '" r="' + Math.max(0.7, r * 0.28).toFixed(1) + '" fill="#FFFFFF" opacity="0.95"/>';
+  }
+
+  function starfish(x, y, r) {
+    var d = '', dots = '';
+    for (var p = 0; p < 5; p++) {
+      var aOut = -Math.PI / 2 + p * (Math.PI * 2 / 5);
+      var aPrev = aOut - Math.PI / 5;
+      var aNext = aOut + Math.PI / 5;
+      var xIn0 = x + Math.cos(aPrev) * r * 0.44;
+      var yIn0 = y + Math.sin(aPrev) * r * 0.44;
+      var xCtrl = x + Math.cos(aOut) * r * 1.48;
+      var yCtrl = y + Math.sin(aOut) * r * 1.48;
+      var xIn1 = x + Math.cos(aNext) * r * 0.44;
+      var yIn1 = y + Math.sin(aNext) * r * 0.44;
+      d += (p === 0 ? 'M' + xIn0.toFixed(1) + ',' + yIn0.toFixed(1) : '') +
+        ' Q' + xCtrl.toFixed(1) + ',' + yCtrl.toFixed(1) + ' ' + xIn1.toFixed(1) + ',' + yIn1.toFixed(1);
+      dots += '<circle cx="' + (x + Math.cos(aOut) * r * 0.46).toFixed(1) + '" cy="' + (y + Math.sin(aOut) * r * 0.46).toFixed(1) + '" r="' + Math.max(0.55, r * 0.08).toFixed(1) + '" fill="#FFF8E2" opacity="0.85"/>';
+    }
+    return '<path d="' + d + ' Z" fill="url(#goldSpark)" stroke="#B88728" stroke-width="0.7" stroke-linejoin="round"/>' +
+      '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="' + Math.max(0.7, r * 0.12).toFixed(1) + '" fill="#FFF8E2" opacity="0.9"/>' +
+      dots;
+  }
+
+  function buildStrands() {
+    strandsEl.innerHTML = '';
+    strandList = [];
+    var w = strandsEl.clientWidth || window.innerWidth;
+    var H = 160, topY = 12;
+    var count = w < 540 ? 3 : 5;
+    var archW = w / count;
+
+    var defs = '<defs>' +
+      '<radialGradient id="pearlGem" cx="35%" cy="32%" r="65%">' +
+        '<stop offset="0%" stop-color="#FFFFFF"/>' +
+        '<stop offset="65%" stop-color="#FFF7E2"/>' +
+        '<stop offset="100%" stop-color="#DFC793"/>' +
+      '</radialGradient>' +
+      '<radialGradient id="aquaGem" cx="35%" cy="32%" r="65%">' +
+        '<stop offset="0%" stop-color="#FFFFFF"/>' +
+        '<stop offset="50%" stop-color="#90E0EF"/>' +
+        '<stop offset="100%" stop-color="#00B4D8"/>' +
+      '</radialGradient>' +
+      '<linearGradient id="goldSpark" x1="0" y1="0" x2="1" y2="1">' +
+        '<stop offset="0%" stop-color="#FFE7A0"/><stop offset="100%" stop-color="#D4A243"/>' +
+      '</linearGradient>' +
+      '<filter id="swagShadow" x="-10%" y="-10%" width="120%" height="130%">' +
+        '<feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0A3D62" flood-opacity="0.16"/>' +
+      '</filter>' +
+    '</defs>';
+
+    var arches = '';
+    for (var i = 0; i < count; i++) {
+      var x0 = i * archW, x1 = (i + 1) * archW, midX = (x0 + x1) * 0.5;
+      var edgeDist = Math.abs(i - (count - 1) / 2) / ((count - 1) / 2 || 1);
+      var sag = 44 + edgeDist * 40;
+      var cy = topY + sag * 2;
+      var cy2 = topY + (sag + 15) * 2;
+
+      var inner = '<path d="M' + x0.toFixed(1) + ',' + topY + ' Q' + midX.toFixed(1) + ',' + cy2.toFixed(1) + ' ' + x1.toFixed(1) + ',' + topY + '" fill="none" stroke="rgba(72,202,228,0.45)" stroke-width="1.1" stroke-dasharray="3 4"/>';
+      inner += '<path d="M' + x0.toFixed(1) + ',' + topY + ' Q' + midX.toFixed(1) + ',' + cy.toFixed(1) + ' ' + x1.toFixed(1) + ',' + topY + '" fill="none" stroke="rgba(212,162,67,0.72)" stroke-width="1.3"/>';
+
+      var beads = Math.max(9, Math.round(archW / 18));
+      for (var b = 1; b < beads; b++) {
+        var u = b / beads;
+        var pt = qPt(x0, topY, midX, cy, x1, topY, u);
+        var centerWeight = Math.sin(Math.PI * u);
+        var r = 2.3 + centerWeight * 2.2;
+        inner += pearlOrb(pt.x, pt.y, r, b % 3 === 0);
+      }
+
+      var dropY = topY + sag;
+      inner += '<line x1="' + midX.toFixed(1) + '" y1="' + (dropY + 4).toFixed(1) + '" x2="' + midX.toFixed(1) + '" y2="' + (dropY + 13).toFixed(1) + '" stroke="#D4A243" stroke-width="1.1"/>';
+      if (i % 2 === 0) {
+        inner += pearlOrb(midX, dropY + 16, 3.8, false);
+        inner += starfish(midX, dropY + 27, 7.6);
+      } else {
+        inner += pearlOrb(midX, dropY + 16, 3.8, true);
+        inner += pearlOrb(midX, dropY + 23, 2.5, false);
+      }
+
+      arches += '<g class="swag" data-i="' + i + '" style="animation-delay:' + (-(i * 0.65)).toFixed(2) + 's;transform-origin:' + midX.toFixed(1) + 'px ' + topY + 'px">' + inner + '</g>';
+    }
+
+    var knots = '';
+    for (var k = 0; k <= count; k++) {
+      var kx = k * archW;
+      if (k > 0 && k < count) {
+        knots += starfish(kx, topY + 2, 7.2) + pearlOrb(kx, topY + 11, 2.7, false);
+      }
+    }
+
+    strandsEl.innerHTML = '<svg class="garland" viewBox="0 0 ' + w + ' ' + H + '" width="' + w + '" height="' + H + '" filter="url(#swagShadow)" aria-hidden="true">' + defs + arches + knots + '</svg>';
+
+    var swags = strandsEl.querySelectorAll('.swag');
+    [].forEach.call(swags, function (el, idx) {
+      el.addEventListener('animationend', function (e) {
+        if (e.animationName === 'swagRipple') e.currentTarget.classList.remove('hit');
+      });
+      el.addEventListener('pointerdown', function (e) {
+        hitStrand(e.currentTarget);
+      });
+      strandList.push({ el: el, x: (idx + 0.5) / count });
+    });
+  }
+  function hitStrand(el) {
+    if (el.classList.contains('hit')) return;
+    el.classList.add('hit');
+  }
+  buildStrands();
+  var resizeTimer;
+  window.addEventListener('resize', function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(buildStrands, 220);
+  });
+  $('top').addEventListener('pointermove', function (e) {
+    if (e.pointerType === 'touch') return;
+    var r = strandsEl.getBoundingClientRect();
+    if (e.clientY - r.top > 165) return;
+    strandList.forEach(function (s) {
+      if (Math.abs(e.clientX - (r.left + s.x * r.width)) < 45) hitStrand(s.el);
+    });
+  });
+
+  /* =========================================================================
+     6. ACCURATE JANUARY 2027 CALENDAR (Jan 1 = Friday, Jan 20 = Wednesday)
+     ========================================================================= */
+  var gh = '';
+  'SMTWTFS'.split('').forEach(function (d) { gh += '<span class="h">' + d + '</span>'; });
+  // Jan 1, 2027 is Friday -> 5 empty cells (Sun, Mon, Tue, Wed, Thu)
+  for (var eCell = 0; eCell < 5; eCell++) gh += '<span></span>';
+  for (var d = 1; d <= 31; d++) {
+    gh += '<span' + (d === 20 ? ' class="on" id="cal20" title="Riyaan\'s Birthday — Jan 20, 2027"' : '') + '>' + d + '</span>';
+  }
+  $('grid').innerHTML = gh;
+
+  var cal20 = $('cal20');
+  if (cal20) {
+    cal20.addEventListener('click', function (e) {
+      var r = e.currentTarget.getBoundingClientRect();
+      burstBubbles(r.left + r.width / 2, r.top + r.height / 2, 60);
+      $('events').scrollIntoView({ behavior: 'smooth' });
+    });
+  }
+  $('mono').addEventListener('click', function (e) {
+    var r = e.currentTarget.getBoundingClientRect();
+    burstBubbles(r.left + r.width / 2, r.top + r.height / 2, 60);
+  });
+
+  /* =========================================================================
+     7. LIVE COUNTDOWN TIMER TO JAN 20, 2027 6:30 PM IST (+05:30)
+     ========================================================================= */
+  var target = Date.parse('2027-01-20T18:30:00+05:30');
+  var end = Date.parse('2027-01-20T22:00:00+05:30');
+  var cd = { d: $('cd-d'), h: $('cd-h'), m: $('cd-m'), s: $('cd-s') };
+  var note = $('count-note');
+
+  function two(n) { return n < 10 ? '0' + n : '' + n; }
+  function tick() {
+    var now = Date.now(), diff = target - now;
+    if (diff <= 0) {
+      cd.d.textContent = '0';
+      cd.h.textContent = cd.m.textContent = cd.s.textContent = '00';
+      note.textContent = now < end
+        ? "The birthday splash is happening right now!"
+        : "Thank you for celebrating Riyaan's special day!";
+      return;
+    }
+    var sec = Math.floor(diff / 1000);
+    cd.d.textContent = Math.floor(sec / 86400);
+    cd.h.textContent = two(Math.floor((sec % 86400) / 3600));
+    cd.m.textContent = two(Math.floor((sec % 3600) / 60));
+    cd.s.textContent = two(sec % 60);
+    cd.s.classList.remove('t');
+    void cd.s.offsetWidth;
+    cd.s.classList.add('t');
+  }
+  tick();
+  setInterval(tick, 1000);
+
+  /* =========================================================================
+     8. SCROLL REVEALS + COUNT-UP DATE NUMBER
+     ========================================================================= */
+  function countUp(t) {
+    var b = t.querySelector('[data-n]');
+    if (!b || reduce) return;
+    var n = +b.getAttribute('data-n'), t0 = performance.now();
+    (function step(now) {
+      var p = Math.min(1, (now - t0) / 700);
+      b.textContent = Math.round(n * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    })(t0);
+  }
+
+  var items = [].slice.call(document.querySelectorAll('.rv'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          if (entry.target.classList.contains('ticket')) countUp(entry.target);
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    items.forEach(function (i) { io.observe(i); });
+  } else {
+    items.forEach(function (i) { i.classList.add('in'); });
+  }
+
+  /* =========================================================================
+     9. PHOTO SHOWCASE: SPARKLES, 3D TILT, FALLBACK & LIVE FILE PREVIEW
+     ========================================================================= */
+  var shot = $('shot'), tilt = $('tilt'), img = $('shotimg'), fallback = $('photoFallback');
+
+  for (var k = 0; k < 12; k++) {
+    var sp = document.createElement('i');
+    sp.className = 'sp';
+    sp.style.left = (4 + Math.random() * 92) + '%';
+    sp.style.top = (4 + Math.random() * 92) + '%';
+    var sz = 10 + Math.random() * 14;
+    sp.style.width = sp.style.height = sz + 'px';
+    sp.style.animationDelay = (Math.random() * 2) + 's';
+    sp.style.animationDuration = (1.1 + Math.random() * 1) + 's';
+    tilt.appendChild(sp);
+  }
+
+  img.addEventListener('error', function () {
+    img.style.display = 'none';
+    fallback.classList.add('show');
+  });
+
+  if (!reduce) {
+    shot.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch') return;
+      var r = shot.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width - 0.5;
+      var y = (e.clientY - r.top) / r.height - 0.5;
+      tilt.style.transform = 'rotateY(' + (x * 8) + 'deg) rotateX(' + (-y * 8) + 'deg)';
+    });
+    shot.addEventListener('pointerleave', function () { tilt.style.transform = ''; });
+  }
+
+  /* Scroll progress bar + subtle photo zoom */
+  var bar = $('bar'), ticking = false;
+  function onScroll() {
+    ticking = false;
+    var max = doc.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+    if (reduce) return;
+    var r = img.parentNode.getBoundingClientRect(), vh = window.innerHeight;
+    var p = Math.min(1, Math.max(0, (vh - r.top) / (vh + r.height)));
+    img.style.setProperty('--z', (1.03 + p * 0.09).toFixed(3));
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
+})();
+</script>
+</body>
+</html>
