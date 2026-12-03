@@ -84,7 +84,7 @@ button { font: inherit; cursor: pointer; }
   z-index: 60;
 }
 
-/* ---------- Opening Split Curtain Gate ---------- */
+/* ---------- Opening Split Curtain Gate (Twin Cartoon Dolphins Cross & Dive) ---------- */
 .gate {
   position: fixed;
   inset: 0;
@@ -101,79 +101,126 @@ button { font: inherit; cursor: pointer; }
   background: linear-gradient(180deg, var(--ocean-top) 0%, var(--ocean-mid) 55%, var(--ocean-deep) 100%);
   background-image:
     repeating-linear-gradient(90deg, rgba(72, 202, 228, .06) 0 2px, transparent 2px 44px),
-    radial-gradient(520px 420px at 50% 45%, rgba(0, 180, 216, .22), transparent 72%),
+    radial-gradient(520px 420px at 50% 45%, rgba(0, 180, 216, .24), transparent 72%),
     linear-gradient(180deg, var(--ocean-top), var(--ocean-deep));
-  transition: transform .9s cubic-bezier(.7, 0, .2, 1);
+  transition: transform 1.02s cubic-bezier(.68, -.02, .22, 1) .12s;
+  overflow: visible;
 }
-.gate .l { left: 0; border-right: 2px solid var(--gold); }
-.gate .r { right: 0; border-left: 2px solid var(--gold); }
-.gate.open .l { transform: translateX(-101%); }
-.gate.open .r { transform: translateX(101%); }
+.gate .l { left: 0; border-right: 2px solid rgba(212, 162, 67, .55); }
+.gate .r { right: 0; border-left: 2px solid rgba(212, 162, 67, .55); }
+.gate.open .l { transform: translateX(-105%); }
+.gate.open .r { transform: translateX(105%); }
+
+.dive-stage {
+  position: relative;
+  width: min(88vw, 480px);
+  height: min(54vw, 290px);
+  margin-bottom: 12px;
+  overflow: visible;
+  pointer-events: none;
+}
+.dive-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: min(56vw, 250px);
+  height: min(56vw, 250px);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(144, 224, 239, .34) 0%, rgba(255, 231, 160, .18) 46%, transparent 72%);
+  animation: pulseHalo 2.6s ease-in-out infinite;
+  transition: opacity .35s ease;
+}
+.gate.open .dive-stage::before { opacity: 0; }
+
+.gate-dolphin {
+  position: absolute;
+  top: 6%;
+  width: min(42vw, 225px);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  filter: drop-shadow(0 18px 34px rgba(2, 12, 24, .58));
+  will-change: transform, opacity;
+}
+.gate-dolphin.dl {
+  left: 2%;
+  z-index: 2;
+  transform-origin: 50% 55%;
+  animation: dolFloatL 2.8s ease-in-out infinite alternate;
+}
+.gate-dolphin.dr {
+  right: 2%;
+  z-index: 3;
+  transform-origin: 50% 55%;
+  animation: dolFloatR 2.8s ease-in-out infinite alternate;
+}
+.gate.open .gate-dolphin.dl {
+  animation: diveCrossL 1.12s cubic-bezier(.38, .06, .32, 1) forwards;
+}
+.gate.open .gate-dolphin.dr {
+  animation: diveCrossR 1.12s cubic-bezier(.38, .06, .32, 1) forwards;
+}
+
+@keyframes dolFloatL {
+  from { transform: translateY(0) rotate(-3deg); }
+  to { transform: translateY(-12px) rotate(3deg); }
+}
+@keyframes dolFloatR {
+  from { transform: scaleX(-1) translateY(0) rotate(-3deg); }
+  to { transform: scaleX(-1) translateY(-12px) rotate(3deg); }
+}
+@keyframes diveCrossL {
+  0% { transform: translate(0, 0) rotate(-3deg) scale(1); opacity: 1; }
+  26% { transform: translate(18%, -16%) rotate(22deg) scale(1.07); opacity: 1; }
+  58% { transform: translate(62%, 14%) rotate(44deg) scale(.92); opacity: 1; }
+  100% { transform: translate(116%, 106%) rotate(58deg) scale(.42); opacity: 0; }
+}
+@keyframes diveCrossR {
+  0% { transform: scaleX(-1) translate(0, 0) rotate(-3deg) scale(1); opacity: 1; }
+  26% { transform: scaleX(-1) translate(18%, -16%) rotate(22deg) scale(1.07); opacity: 1; }
+  58% { transform: scaleX(-1) translate(62%, 14%) rotate(44deg) scale(.92); opacity: 1; }
+  100% { transform: scaleX(-1) translate(116%, 106%) rotate(58deg) scale(.42); opacity: 0; }
+}
 
 .seal {
   position: relative;
-  z-index: 2;
+  z-index: 4;
   text-align: center;
   color: #fff;
-  padding: 24px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   animation: sealIn .75s .05s both var(--pop);
-  transition: opacity .35s, transform .5s;
-}
-.gate.open .seal { opacity: 0; transform: scale(1.22); }
-
-.medal {
-  position: relative;
-  width: min(58vw, 220px);
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 30%, #FFFFFF, #E5F6FA 75%, #CBEBF5 100%);
-  border: 3px solid var(--gold);
-  box-shadow: 0 0 0 8px rgba(255, 231, 160, .32), 0 18px 50px rgba(0, 0, 0, .42);
-  display: grid;
-  place-items: center;
-  margin: 0 auto 20px;
-  padding: 14px;
-  animation: bob 1.8s ease-in-out infinite;
-}
-.medal::after {
-  content: "";
-  position: absolute;
-  inset: -9px;
-  border-radius: 50%;
-  border: 3px solid var(--gold-hi);
-  animation: ring 1.6s ease-out infinite;
-}
-.seal .tam {
-  font-family: var(--tamil);
-  font-size: 1.95rem;
-  color: var(--gold-hi);
-  text-shadow: 0 2px 12px rgba(0, 0, 0, .35);
-}
-.seal .sub {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: 1.15rem;
-  opacity: .92;
-  margin-top: 2px;
 }
 .seal .tap {
   display: inline-block;
-  margin-top: 12px;
-  padding: 10px 22px;
+  margin-top: 4px;
+  padding: 12px 28px;
   border-radius: 999px;
   background: linear-gradient(135deg, var(--gold-hi), var(--gold));
   color: var(--ocean-deep);
   font-weight: 700;
-  font-size: .82rem;
-  letter-spacing: .22em;
+  font-size: .88rem;
+  letter-spacing: .24em;
   text-transform: uppercase;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, .3);
-  animation: bob 1.3s ease-in-out infinite;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .38);
+  animation: bob 1.4s ease-in-out infinite;
+  transition: opacity .26s ease, transform .3s ease;
+}
+.gate.open .seal .tap {
+  animation: none;
+  opacity: 0;
+  transform: translateY(10px) scale(.86);
 }
 
-@keyframes sealIn { from { opacity: 0; transform: translateY(24px) scale(.82); } to { opacity: 1; transform: none; } }
-@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-@keyframes ring { from { transform: scale(1); opacity: .9; } to { transform: scale(1.34); opacity: 0; } }
+@keyframes sealIn { from { opacity: 0; transform: translateY(24px) scale(.86); } to { opacity: 1; transform: none; } }
+@keyframes pulseHalo {
+  0%, 100% { transform: scale(.95); opacity: .7; }
+  50% { transform: scale(1.18); opacity: 1; }
+}
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
 
 /* ---------- Entrance Choreography ---------- */
 .js:not(.go) .an { opacity: 0; }
@@ -642,14 +689,53 @@ button { font: inherit; cursor: pointer; }
   margin-top: 20px;
 }
 .ocean-crest {
+  position: relative;
   margin: 34px auto 0;
-  width: min(100%, 460px);
-  animation: seaSwing 4.2s ease-in-out infinite;
-  transform-origin: 50% 50%;
+  width: min(100%, 480px);
+  height: 215px;
+}
+.ocean-crest svg.reef-base {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.ocean-crest .sp-dol {
+  position: absolute;
+  left: 50%;
+  top: 6px;
+  width: 162px;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 10px 18px rgba(10, 61, 98, .22));
+  animation: seaLeap 3.6s ease-in-out infinite;
+}
+.ocean-crest .sp-nemo {
+  position: absolute;
+  left: 16%;
+  top: 68px;
+  width: 72px;
+  filter: drop-shadow(0 6px 10px rgba(10, 61, 98, .18));
+  animation: seaSwing 3.2s ease-in-out infinite;
+}
+.ocean-crest .sp-dory {
+  position: absolute;
+  right: 15%;
+  top: 62px;
+  width: 78px;
+  transform: scaleX(-1);
+  filter: drop-shadow(0 6px 10px rgba(10, 61, 98, .18));
+  animation: seaSwingRev 3.5s ease-in-out infinite;
+}
+@keyframes seaLeap {
+  0%, 100% { transform: translateX(-50%) translateY(0) rotate(-2deg); }
+  50% { transform: translateX(-50%) translateY(-10px) rotate(2deg); }
 }
 @keyframes seaSwing {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-7px); }
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-7px) rotate(2deg); }
+}
+@keyframes seaSwingRev {
+  0%, 100% { transform: scaleX(-1) translateY(0) rotate(-2deg); }
+  50% { transform: scaleX(-1) translateY(-7px) rotate(2deg); }
 }
 
 /* ---------- Ticket-Style Event Section ---------- */
@@ -873,8 +959,57 @@ button { font: inherit; cursor: pointer; }
   background: linear-gradient(180deg, var(--paper-bright) 0%, #E4F5FA 100%);
 }
 .welcome-reef {
-  width: min(86vw, 380px);
+  position: relative;
+  width: min(94vw, 460px);
+  height: 250px;
   margin: 0 auto;
+}
+.welcome-reef svg.reef-floor {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.welcome-reef img {
+  position: absolute;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 16px rgba(10, 61, 98, .2));
+}
+.welcome-reef .wr-dol {
+  left: 50%;
+  top: 12px;
+  width: 148px;
+  transform: translateX(-50%);
+  animation: seaLeap 3.8s ease-in-out infinite;
+}
+.welcome-reef .wr-nemo {
+  left: 11%;
+  top: 112px;
+  width: 74px;
+  animation: seaSwing 3.1s ease-in-out infinite;
+}
+.welcome-reef .wr-dory {
+  right: 11%;
+  top: 110px;
+  width: 82px;
+  animation: seaSwingRev 3.4s ease-in-out infinite;
+}
+.welcome-reef .wr-yellow {
+  left: 18%;
+  top: 36px;
+  width: 58px;
+  animation: seaSwing 2.9s ease-in-out -.6s infinite;
+}
+.welcome-reef .wr-angel {
+  right: 11%;
+  top: 22px;
+  width: 64px;
+  animation: seaSwingRev 3.3s ease-in-out -.9s infinite;
+}
+.welcome-reef .wr-jelly {
+  left: 5%;
+  top: 10px;
+  width: 42px;
+  opacity: .9;
   animation: seaSwing 4.2s ease-in-out infinite;
 }
 .close h2 {
@@ -945,55 +1080,14 @@ button { font: inherit; cursor: pointer; }
 <!-- Top Scroll Progress Indicator -->
 <div id="bar"></div>
 
-<!-- Opening Split Curtain Gate -->
+<!-- Opening Split Curtain Gate (Twin Cartoon Dolphins Cross & Dive) -->
 <div class="gate" id="gate" role="button" tabindex="0" aria-label="Open Riyaan's Under the Sea Birthday Invitation">
   <div class="half l"></div>
   <div class="half r"></div>
   <div class="seal">
-    <div class="medal">
-      <!-- Ocean Crest Logo with Leaping Dolphin, Waves & Monogram R -->
-      <svg viewBox="0 0 200 200" aria-hidden="true">
-        <defs>
-          <linearGradient id="crestGold" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#D4A243"/>
-            <stop offset="50%" stop-color="#FFE7A0"/>
-            <stop offset="100%" stop-color="#B88728"/>
-          </linearGradient>
-          <linearGradient id="crestSea" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#48CAE4"/>
-            <stop offset="55%" stop-color="#0A3D62"/>
-            <stop offset="100%" stop-color="#041C32"/>
-          </linearGradient>
-          <radialGradient id="crestHalo" cx="50%" cy="45%" r="55%">
-            <stop offset="0%" stop-color="#FFFFFF"/>
-            <stop offset="65%" stop-color="#E8F7FC"/>
-            <stop offset="100%" stop-color="#CBEBF5"/>
-          </radialGradient>
-        </defs>
-        <circle cx="100" cy="100" r="90" fill="none" stroke="url(#crestGold)" stroke-width="2.4" stroke-dasharray="4 4"/>
-        <circle cx="100" cy="100" r="78" fill="url(#crestHalo)" stroke="rgba(212,162,67,.42)" stroke-width="1.2"/>
-        <!-- Graceful Leaping Dolphin -->
-        <g transform="translate(52, 26) scale(0.56)">
-          <path d="M22,94 C36,34 114,10 158,48 C166,55 174,56 182,52 C177,64 166,70 154,68 C134,82 98,78 72,62 C55,74 40,94 30,114 C22,120 8,122 2,115 C12,106 18,100 22,94 Z" fill="url(#crestSea)"/>
-          <path d="M78,28 C84,10 100,10 104,26 Z" fill="#0A3D62"/>
-          <path d="M100,68 C108,86 98,95 88,85 Z" fill="#072B47"/>
-          <path d="M56,64 Q102,78 148,62" fill="none" stroke="#90E0EF" stroke-width="3.6" stroke-linecap="round" opacity=".75"/>
-          <circle cx="150" cy="49" r="3" fill="#FFFFFF"/>
-          <circle cx="151" cy="49" r="1.4" fill="#041C32"/>
-        </g>
-        <!-- Monogram R -->
-        <text x="100" y="128" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif" font-size="56" font-weight="700" fill="#0A3D62">R</text>
-        <!-- Sculpted Ocean Wave Base -->
-        <path d="M36,142 Q68,128 100,140 T164,138 Q144,168 100,170 Q56,168 36,142 Z" fill="#0096C7" opacity=".24"/>
-        <path d="M40,144 Q70,132 100,143 T160,141" fill="none" stroke="#00B4D8" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M52,154 Q80,144 108,153 T148,151" fill="none" stroke="#D4A243" stroke-width="1.4" stroke-linecap="round" opacity=".85"/>
-        <!-- Starfish & Bubbles -->
-        <path d="M100,151 l2,4.4 4.8,.5 -3.6,3.2 1,4.8 -4.2,-2.5 -4.2,2.5 1,-4.8 -3.6,-3.2 4.8,-.5 z" fill="#FFE7A0" stroke="#B88728" stroke-width=".9"/>
-        <circle cx="52" cy="70" r="3.8" fill="#90E0EF" opacity=".85"/>
-        <circle cx="44" cy="56" r="2.2" fill="#FFE7A0"/>
-        <circle cx="150" cy="64" r="4" fill="#48CAE4" opacity=".8"/>
-        <circle cx="158" cy="50" r="2.2" fill="#90E0EF"/>
-      </svg>
+    <div class="dive-stage">
+      <img class="gate-dolphin dl" src="assets/dolphin.png" alt="Cute smiling dolphin on left">
+      <img class="gate-dolphin dr" src="assets/dolphin.png" alt="Cute smiling dolphin on right">
     </div>
     <div class="tap">Tap to Dive In</div>
   </div>
@@ -1134,22 +1228,17 @@ button { font: inherit; cursor: pointer; }
       <p class="rv d2">An evening overflowing with ocean magic, sweet cake, shimmering bubbles, laughter, and joyful memories awaits—and it won't be the same without you!</p>
       <p class="sign rv d3">With oceans of love, Riyaan B.N &amp; Family</p>
 
-      <!-- Polished Ocean Wave, Pearl Shell & Leaping Dolphin Keepsake Crest -->
-      <div class="ocean-crest rv" aria-label="Leaping dolphin over sculpted ocean waves, coral reef, and glowing pearl shell">
-        <svg viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
+      <!-- Updated Theme Vignette: Cute Smiling Dolphin, Nemo & Dory over Pearl Sanctuary Waves -->
+      <div class="ocean-crest rv" aria-label="Smiling dolphin, Nemo, and Dory swimming over ocean waves and pearl shell">
+        <svg class="reef-base" viewBox="0 0 480 215" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="crestSky" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#CAF0F8" stop-opacity=".45"/>
+              <stop offset="0%" stop-color="#CAF0F8" stop-opacity=".46"/>
               <stop offset="100%" stop-color="#48CAE4" stop-opacity=".06"/>
-            </linearGradient>
-            <linearGradient id="crestDol" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#00B4D8"/>
-              <stop offset="55%" stop-color="#0A3D62"/>
-              <stop offset="100%" stop-color="#041C32"/>
             </linearGradient>
             <linearGradient id="crestWaveA" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0%" stop-color="#48CAE4" stop-opacity=".3"/>
-              <stop offset="50%" stop-color="#0096C7" stop-opacity=".85"/>
+              <stop offset="50%" stop-color="#0096C7" stop-opacity=".86"/>
               <stop offset="100%" stop-color="#48CAE4" stop-opacity=".3"/>
             </linearGradient>
             <linearGradient id="crestWaveB" x1="0" y1="0" x2="1" y2="0">
@@ -1168,57 +1257,35 @@ button { font: inherit; cursor: pointer; }
               <stop offset="100%" stop-color="#D4A243"/>
             </radialGradient>
           </defs>
-
-          <!-- Soft Pearl-Aqua Halo Backdrop -->
-          <path d="M90,156 A150,130 0 0,1 390,156 Z" fill="url(#crestSky)"/>
-          <path d="M104,154 A136,118 0 0,1 376,154" fill="none" stroke="url(#crestGoldArc)" stroke-width="1.3" stroke-dasharray="4 5"/>
-
-          <!-- Delicate Left & Right Coral Fan Branches -->
+          <path d="M84,160 A156,136 0 0,1 396,160 Z" fill="url(#crestSky)"/>
+          <path d="M98,158 A142,122 0 0,1 382,158" fill="none" stroke="url(#crestGoldArc)" stroke-width="1.3" stroke-dasharray="4 5"/>
           <g opacity=".82">
-            <path d="M96,162 C90,138 74,126 66,112 M86,136 C96,126 98,116 96,106 M78,128 C66,126 58,122 54,116" fill="none" stroke="#FF6B81" stroke-width="4" stroke-linecap="round"/>
-            <path d="M116,164 C112,146 118,132 112,118 M114,142 C106,136 102,130 102,124" fill="none" stroke="#48CAE4" stroke-width="3.2" stroke-linecap="round"/>
-            <path d="M384,162 C390,138 406,126 414,112 M394,136 C384,126 382,116 384,106 M402,128 C414,126 422,122 426,116" fill="none" stroke="#FF6B81" stroke-width="4" stroke-linecap="round"/>
-            <path d="M364,164 C368,146 362,132 368,118 M366,142 C374,136 378,130 378,124" fill="none" stroke="#48CAE4" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M90,164 C84,140 68,128 60,114 M80,138 C90,128 92,118 90,108 M72,130 C60,128 52,124 48,118" fill="none" stroke="#FF6B81" stroke-width="4" stroke-linecap="round"/>
+            <path d="M110,166 C106,148 112,134 106,120 M108,144 C100,138 96,132 96,126" fill="none" stroke="#48CAE4" stroke-width="3.2" stroke-linecap="round"/>
+            <path d="M390,164 C396,140 412,128 420,114 M400,138 C390,128 388,118 390,108 M408,130 C420,128 428,124 432,118" fill="none" stroke="#FF6B81" stroke-width="4" stroke-linecap="round"/>
+            <path d="M370,166 C374,148 368,134 374,120 M372,144 C380,138 384,132 384,126" fill="none" stroke="#48CAE4" stroke-width="3.2" stroke-linecap="round"/>
           </g>
-
-          <!-- Graceful Leaping Dolphin Silhouette -->
-          <g transform="translate(154, 42)">
-            <path d="M22,94 C36,34 114,10 158,48 C166,55 174,56 182,52 C177,64 166,70 154,68 C134,82 98,78 72,62 C55,74 40,94 30,114 C22,120 8,122 2,115 C12,106 18,100 22,94 Z" fill="url(#crestDol)"/>
-            <!-- Dorsal & Pectoral Fins -->
-            <path d="M78,28 C84,10 100,10 104,26 Z" fill="#0A3D62"/>
-            <path d="M100,68 C108,86 98,95 88,85 Z" fill="#072B47"/>
-            <!-- Soft Belly Highlight -->
-            <path d="M56,64 Q102,78 148,62" fill="none" stroke="#90E0EF" stroke-width="3.5" stroke-linecap="round" opacity=".7"/>
-            <circle cx="150" cy="49" r="2.6" fill="#FFFFFF"/>
-            <circle cx="150.8" cy="49" r="1.2" fill="#041C32"/>
-          </g>
-
-          <!-- Layered Curling Ocean Waves -->
-          <path d="M40,162 C95,138 155,172 240,150 C325,128 385,168 440,152 C405,176 320,186 240,182 C160,178 85,176 40,162 Z" fill="url(#crestWaveA)"/>
-          <path d="M54,170 C120,148 180,180 245,162 C310,144 375,174 426,162 C382,190 310,196 240,194 C168,192 98,188 54,170 Z" fill="url(#crestWaveB)"/>
-          <path d="M68,164 C128,146 184,174 245,158 C306,142 368,170 416,158" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".78"/>
-          <path d="M108,178 C168,166 210,184 268,172 C320,162 360,176 392,172" fill="none" stroke="#FFE7A0" stroke-width="1.3" stroke-linecap="round" opacity=".7"/>
-
-          <!-- Scallop Shell & Luminous Pearl Centerpiece -->
-          <g transform="translate(218, 148)">
+          <path d="M40,164 C95,140 155,174 240,152 C325,130 385,170 440,154 C405,178 320,188 240,184 C160,180 85,178 40,164 Z" fill="url(#crestWaveA)"/>
+          <path d="M54,172 C120,150 180,182 245,164 C310,146 375,176 426,164 C382,192 310,198 240,196 C168,194 98,190 54,172 Z" fill="url(#crestWaveB)"/>
+          <path d="M68,166 C128,148 184,176 245,160 C306,144 368,172 416,160" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".78"/>
+          <path d="M108,180 C168,168 210,186 268,174 C320,164 360,178 392,174" fill="none" stroke="#FFE7A0" stroke-width="1.3" stroke-linecap="round" opacity=".7"/>
+          <g transform="translate(218, 150)">
             <path d="M4,24 Q22,34 40,24 Q44,8 22,2 Q0,8 4,24 Z" fill="#FFF8E7" stroke="#D4A243" stroke-width="1.6"/>
             <path d="M22,3 L22,26 M13,6 L17,26 M31,6 L27,26" stroke="#D4A243" stroke-width="1" opacity=".65"/>
             <circle cx="22" cy="17" r="5" fill="url(#pearlOrbGlow)" stroke="#B88728" stroke-width=".9"/>
             <circle cx="20.4" cy="15.4" r="1.4" fill="#FFFFFF"/>
           </g>
-
-          <!-- Golden Starfish & Shimmering Bubbles -->
-          <path d="M168,165 l2.6,5.8 6.4,.6 -4.8,4.3 1.4,6.4 -5.6,-3.3 -5.6,3.3 1.4,-6.4 -4.8,-4.3 6.4,-.6 z" fill="#FFE7A0" stroke="#D4A243" stroke-width="1"/>
-          <path d="M312,163 l2.2,5 5.6,.5 -4.2,3.7 1.2,5.6 -4.8,-2.9 -4.8,2.9 1.2,-5.6 -4.2,-3.7 5.6,-.5 z" fill="#FF9EB5" stroke="#FF6B81" stroke-width=".9"/>
-          <circle cx="144" cy="76" r="5" fill="rgba(144,224,239,.45)" stroke="#48CAE4" stroke-width="1.2"/>
-          <circle cx="132" cy="58" r="3" fill="#FFE7A0" opacity=".85"/>
-          <circle cx="344" cy="64" r="5.5" fill="rgba(144,224,239,.45)" stroke="#48CAE4" stroke-width="1.2"/>
-          <circle cx="358" cy="48" r="3" fill="#FFFFFF" opacity=".9"/>
-          <!-- 4-Point Sparkles -->
-          <path d="M240,24 Q241,30 247,31 Q241,32 240,38 Q239,32 233,31 Q239,30 240,24 Z" fill="#D4A243"/>
-          <path d="M120,94 Q120.8,98 125,98.8 Q120.8,99.6 120,104 Q119.2,99.6 115,98.8 Q119.2,98 120,94 Z" fill="#00B4D8" opacity=".8"/>
-          <path d="M356,96 Q356.8,100 361,100.8 Q356.8,101.6 356,106 Q355.2,101.6 351,100.8 Q355.2,100 356,96 Z" fill="#D4A243" opacity=".85"/>
+          <path d="M168,167 l2.6,5.8 6.4,.6 -4.8,4.3 1.4,6.4 -5.6,-3.3 -5.6,3.3 1.4,-6.4 -4.8,-4.3 6.4,-.6 z" fill="#FFE7A0" stroke="#D4A243" stroke-width="1"/>
+          <path d="M312,165 l2.2,5 5.6,.5 -4.2,3.7 1.2,5.6 -4.8,-2.9 -4.8,2.9 1.2,-5.6 -4.2,-3.7 5.6,-.5 z" fill="#FF9EB5" stroke="#FF6B81" stroke-width=".9"/>
+          <circle cx="144" cy="60" r="5" fill="rgba(144,224,239,.45)" stroke="#48CAE4" stroke-width="1.2"/>
+          <circle cx="344" cy="54" r="5.5" fill="rgba(144,224,239,.45)" stroke="#48CAE4" stroke-width="1.2"/>
+          <path d="M240,14 Q241,20 247,21 Q241,22 240,28 Q239,22 233,21 Q239,20 240,14 Z" fill="#D4A243"/>
+          <path d="M126,84 Q126.8,88 131,88.8 Q126.8,89.6 126,94 Q125.2,89.6 121,88.8 Q125.2,88 126,84 Z" fill="#00B4D8" opacity=".8"/>
+          <path d="M354,84 Q354.8,88 359,88.8 Q354.8,89.6 354,94 Q353.2,89.6 349,88.8 Q353.2,88 354,84 Z" fill="#D4A243" opacity=".85"/>
         </svg>
+        <img class="sp-dol" src="assets/dolphin.png" alt="" aria-hidden="true">
+        <img class="sp-nemo" src="assets/nemo.png" alt="" aria-hidden="true">
+        <img class="sp-dory" src="assets/dory.png" alt="" aria-hidden="true">
       </div>
     </div>
   </section>
@@ -1298,56 +1365,49 @@ button { font: inherit; cursor: pointer; }
   <!-- Closing Welcoming Sea Animals Section -->
   <section class="close">
     <div class="wrap">
-      <!-- Welcoming Underwater Reef & Sea Animals SVG -->
-      <div class="welcome-reef rv" aria-label="Welcoming sea animals over a coral reef">
-        <svg viewBox="0 0 420 260" xmlns="http://www.w3.org/2000/svg">
-          <!-- Coral Reef Base -->
-          <path d="M30 236 Q120 206 210 226 Q300 244 390 228 L390 254 L30 254 Z" fill="#BCE7F2" opacity=".7"/>
-          <path d="M62 234 C54 202, 42 192, 54 176 C64 188, 66 202, 74 234" fill="#FF6B81"/>
-          <path d="M342 234 C350 200, 368 188, 354 170 C342 184, 340 200, 330 234" fill="#F4A261"/>
-          <path d="M112 232 Q104 204 118 184 Q128 202 122 232" fill="#2A9D8F"/>
-          <path d="M292 232 Q302 200 286 180 Q276 200 282 232" fill="#2A9D8F"/>
-
-          <!-- Cheerful Waving Octopus -->
-          <g transform="translate(158, 122)">
-            <circle cx="52" cy="36" r="32" fill="#FF6B81"/>
-            <!-- Waving Tentacles -->
-            <path d="M26 56 Q6 42 12 24" stroke="#FF6B81" stroke-width="10" stroke-linecap="round" fill="none"/>
-            <path d="M78 56 Q98 40 94 22" stroke="#FF6B81" stroke-width="10" stroke-linecap="round" fill="none"/>
-            <path d="M34 64 Q24 88 14 84" stroke="#FF6B81" stroke-width="9" stroke-linecap="round" fill="none"/>
-            <path d="M52 66 Q52 92 60 92" stroke="#FF6B81" stroke-width="9" stroke-linecap="round" fill="none"/>
-            <path d="M70 64 Q80 88 90 84" stroke="#FF6B81" stroke-width="9" stroke-linecap="round" fill="none"/>
-            <!-- Eyes & Smile -->
-            <circle cx="40" cy="32" r="5" fill="#fff"/>
-            <circle cx="64" cy="32" r="5" fill="#fff"/>
-            <circle cx="41" cy="32" r="2.5" fill="#041C32"/>
-            <circle cx="65" cy="32" r="2.5" fill="#041C32"/>
-            <path d="M42 46 Q52 55 62 46" stroke="#fff" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-          </g>
-
-          <!-- Leaping Dolphin Left -->
-          <g transform="translate(26, 44) scale(0.62)">
-            <path d="M18 90 C38 30, 128 16, 178 58 C192 70, 204 68, 214 64 C206 78, 192 86, 174 86 C148 98, 108 92, 82 76 C64 86, 46 104, 34 122 C28 130, 14 134, 4 128 C14 116, 18 104, 18 90 Z" fill="#00B4D8"/>
-            <circle cx="166" cy="58" r="4" fill="#fff"/>
-          </g>
-
-          <!-- Waving Turtle Right -->
-          <g transform="translate(274, 46) scale(0.85)">
-            <ellipse cx="64" cy="60" rx="34" ry="22" fill="#2A9D8F"/>
-            <circle cx="24" cy="56" r="11" fill="#74C69D"/>
-            <circle cx="20" cy="54" r="2.2" fill="#041C32"/>
-            <path d="M46 74 Q32 90 42 98 Q54 88 58 76" fill="#52B788"/>
-            <path d="M76 76 Q88 92 98 86" stroke="#52B788" stroke-width="8" stroke-linecap="round" fill="none"/>
-          </g>
-
-          <!-- Little Tropical Fish & Bubbles -->
-          <ellipse cx="212" cy="58" rx="18" ry="11" fill="#FFD166"/>
-          <path d="M228 58 L240 48 L240 68 Z" fill="#FFD166"/>
-          <circle cx="202" cy="56" r="2" fill="#041C32"/>
-          <circle cx="178" cy="40" r="5" fill="#48CAE4" opacity=".7"/>
-          <circle cx="168" cy="24" r="3" fill="#90E0EF"/>
-          <circle cx="252" cy="36" r="4" fill="#48CAE4" opacity=".65"/>
+      <!-- Updated Coral Reef Farewell Gathering Matching Card Characters -->
+      <div class="welcome-reef rv" aria-label="Smiling dolphin, Nemo, Dory, yellow fish, angelfish, and jellyfish over a coral reef">
+        <svg class="reef-floor" viewBox="0 0 460 250" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="reefSand" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#CAF0F8" stop-opacity=".2"/>
+              <stop offset="50%" stop-color="#90E0EF" stop-opacity=".72"/>
+              <stop offset="100%" stop-color="#CAF0F8" stop-opacity=".2"/>
+            </linearGradient>
+            <linearGradient id="reefGlow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#90E0EF" stop-opacity=".35"/>
+              <stop offset="100%" stop-color="#48CAE4" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="230" cy="140" rx="185" ry="105" fill="url(#reefGlow)"/>
+          <!-- Coral Reef Floor & Sea Fans -->
+          <path d="M24,226 Q126,188 230,208 Q334,226 436,204 C414,234 334,244 230,244 C126,244 46,236 24,226 Z" fill="url(#reefSand)"/>
+          <path d="M36,222 Q130,196 230,214 Q330,230 424,210" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".7"/>
+          <!-- Left Coral & Anemone -->
+          <path d="M64,224 C56,192 40,176 48,158 M58,196 C68,184 72,170 70,158 M52,184 C38,182 30,176 26,168" fill="none" stroke="#FF6B81" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M98,220 C94,198 104,182 98,166 M98,194 C88,188 84,180 84,174" fill="none" stroke="#2EC4B6" stroke-width="4" stroke-linecap="round"/>
+          <path d="M132,222 C126,204 128,192 134,184 C140,192 142,204 138,222 Z" fill="#FF9EB5"/>
+          <!-- Right Coral & Anemone -->
+          <path d="M396,222 C404,190 420,174 412,156 M402,194 C392,182 388,168 390,156 M408,182 C422,180 430,174 434,166" fill="none" stroke="#FF6B81" stroke-width="5.5" stroke-linecap="round"/>
+          <path d="M362,218 C366,196 356,180 362,164 M362,192 C372,186 376,178 376,172" fill="none" stroke="#2EC4B6" stroke-width="4" stroke-linecap="round"/>
+          <path d="M326,220 C320,202 324,190 330,182 C336,190 338,202 332,220 Z" fill="#FFE7A0"/>
+          <!-- Starfish & Pearl Accents -->
+          <path d="M188,205 l3,6.6 7.2,.7 -5.4,4.8 1.6,7.2 -6.4,-3.8 -6.4,3.8 1.6,-7.2 -5.4,-4.8 7.2,-.7 z" fill="#FF8C61" stroke="#FFE7A0" stroke-width="1.2"/>
+          <path d="M276,208 l2.6,5.6 6.2,.6 -4.6,4.2 1.4,6.2 -5.6,-3.2 -5.6,3.2 1.4,-6.2 -4.6,-4.2 6.2,-.6 z" fill="#FFE7A0" stroke="#D4A243" stroke-width="1.1"/>
+          <circle cx="230" cy="222" r="5.5" fill="#FFF8E7" stroke="#D4A243" stroke-width="1.2"/>
+          <circle cx="228.5" cy="220.5" r="1.6" fill="#FFFFFF"/>
+          <!-- Rising Bubbles & Sparkles -->
+          <circle cx="176" cy="54" r="4.5" fill="rgba(144,224,239,.45)" stroke="#48CAE4" stroke-width="1.2"/>
+          <circle cx="294" cy="48" r="5" fill="rgba(144,224,239,.45)" stroke="#48CAE4" stroke-width="1.2"/>
+          <circle cx="230" cy="14" r="3.5" fill="#FFE7A0" opacity=".85"/>
+          <path d="M230,4 Q231,10 237,11 Q231,12 230,18 Q229,12 223,11 Q229,10 230,4 Z" fill="#D4A243" opacity=".85"/>
         </svg>
+        <img class="wr-jelly" src="assets/jellyfish.png" alt="" aria-hidden="true">
+        <img class="wr-yellow" src="assets/yellowfish.png" alt="" aria-hidden="true">
+        <img class="wr-angel" src="assets/angelfish.png" alt="" aria-hidden="true">
+        <img class="wr-dol" src="assets/dolphin.png" alt="" aria-hidden="true">
+        <img class="wr-nemo" src="assets/nemo.png" alt="" aria-hidden="true">
+        <img class="wr-dory" src="assets/dory.png" alt="" aria-hidden="true">
       </div>
 
       <h2 class="rv d1">
@@ -1432,139 +1492,149 @@ document.documentElement.classList.add('js');
     }
   }
 
-  /* Create swimming sea creatures (clownfish, yellow tang, blue fish, sea turtle, jellyfish) */
-  function createCreature(init) {
-    var types = ['clown', 'tang', 'blue', 'turtle', 'jelly'];
-    var type = types[Math.floor(Math.random() * types.length)];
+  /* Load photorealistic underwater sprite PNGs */
+  var spritePaths = {
+    nemo: 'assets/nemo.png',
+    dory: 'assets/dory.png',
+    yellow: 'assets/yellowfish.png',
+    angel: 'assets/angelfish.png',
+    turtle: 'assets/turtle.png',
+    jelly: 'assets/jellyfish.png'
+  };
+  var sprites = {};
+  Object.keys(spritePaths).forEach(function (k) {
+    var im = new Image();
+    im.src = spritePaths[k];
+    sprites[k] = im;
+  });
+
+  /* Create swimming reef fish: balanced Nemo, Dory, Yellow Butterflyfish, Angelfish, Jellyfish, and rare Sea Turtle */
+  function createCreature(init, forcedType) {
+    var hasTurtle = creatures.some(function (x) { return x.type === 'turtle'; });
+    var type = forcedType;
+    if (!type) {
+      if (!init && !hasTurtle && Math.random() < 0.06) {
+        type = 'turtle';
+      } else {
+        var types = ['nemo', 'nemo', 'dory', 'dory', 'yellow', 'yellow', 'angel', 'angel', 'jelly'];
+        type = types[Math.floor(Math.random() * types.length)];
+      }
+    }
     var dir = Math.random() < 0.5 ? 1 : -1;
-    var scale = type === 'turtle' ? (0.75 + Math.random() * 0.45)
-              : type === 'jelly'  ? (0.65 + Math.random() * 0.45)
-              : (0.55 + Math.random() * 0.65);
 
     if (type === 'jelly') {
       return {
         type: 'jelly',
-        x: Math.random() * W,
-        y: init ? Math.random() * H : H + 50,
-        vx: (Math.random() - 0.5) * 0.35,
-        vy: -(0.45 + Math.random() * 0.55),
-        scale: scale,
+        x: 40 + Math.random() * Math.max(80, W - 80),
+        y: init ? Math.random() * H : H + 90,
+        vx: (Math.random() - 0.5) * 0.25,
+        vy: -(0.5 + Math.random() * 0.3),
+        w: 42 + Math.random() * 20,
         phase: Math.random() * 6.28,
-        alpha: 0.48 + Math.random() * 0.25,
-        color: Math.random() < 0.5 ? '#FF9EB5' : '#90E0EF'
+        alpha: 0.74 + Math.random() * 0.2
       };
     }
 
+    var baseW = type === 'turtle' ? (80 + Math.random() * 28)
+              : type === 'dory'   ? (60 + Math.random() * 26)
+              : type === 'angel'  ? (58 + Math.random() * 26)
+              : type === 'yellow' ? (54 + Math.random() * 22)
+              : (54 + Math.random() * 24);
     return {
       type: type,
       dir: dir,
-      x: init ? Math.random() * W : (dir === 1 ? -70 : W + 70),
-      y: 60 + Math.random() * (H - 120),
-      speed: (type === 'turtle' ? 0.65 : 0.95) + Math.random() * 0.35,
-      scale: scale,
+      x: init ? Math.random() * W : (dir === 1 ? -120 : W + 120),
+      y: 70 + Math.random() * Math.max(120, H - 140),
+      speed: (type === 'turtle' ? 0.65 : 0.92) + Math.random() * 0.34,
+      w: baseW,
       phase: Math.random() * 6.28,
-      bobAmp: 0.28 + Math.random() * 0.22,
-      alpha: 0.55 + Math.random() * 0.3
+      bobAmp: 0.26 + Math.random() * 0.2,
+      alpha: 0.8 + Math.random() * 0.16
     };
   }
 
   var ambientCount = W < 600 ? 18 : 30;
-  var creatureCount = W < 600 ? 9 : 15;
+  var creatureCount = W < 600 ? 7 : 12;
   if (!reduce) {
     for (var i = 0; i < ambientCount; i++) bubbles.push(createAmbientBubble(true));
-    for (var j = 0; j < creatureCount; j++) creatures.push(createCreature(true));
+    var seedPool = ['nemo', 'dory', 'yellow', 'angel', 'nemo', 'dory', 'yellow', 'angel', 'jelly', 'nemo', 'yellow', 'dory'];
+    for (var j = 0; j < creatureCount; j++) {
+      creatures.push(createCreature(true, seedPool[j] || null));
+    }
   }
 
-  function drawFish(c) {
-    var wag = Math.sin(c.phase * 2.2) * 5;
+  /* Draw photorealistic fish/turtle/jellyfish with swim undulation & soft transparency over baby's photo */
+  function drawFish(c, babyBox) {
+    var im = sprites[c.type];
+    if (!im || !im.complete || !im.naturalWidth) return;
+
+    var aspect = im.naturalHeight / im.naturalWidth;
+    var dw = c.w;
+    var dh = dw * aspect;
+
+    var drawAlpha = c.alpha;
+    if (babyBox && babyBox.width > 0 &&
+        c.x + dw * 0.5 > babyBox.left && c.x - dw * 0.5 < babyBox.right &&
+        c.y + dh * 0.5 > babyBox.top && c.y - dh * 0.5 < babyBox.bottom) {
+      drawAlpha = c.alpha * 0.22;
+    }
+
     cx.save();
     cx.translate(c.x, c.y);
-    cx.scale(c.dir * c.scale, c.scale);
-    cx.globalAlpha = c.alpha;
+    cx.globalAlpha = drawAlpha;
 
-    if (c.type === 'clown') {
-      // Tail
-      cx.fillStyle = '#FF7B00';
-      cx.beginPath();
-      cx.moveTo(-16, 0);
-      cx.lineTo(-30, -10 + wag * 0.6);
-      cx.lineTo(-30, 10 + wag * 0.6);
-      cx.closePath();
-      cx.fill();
-      // Body
-      cx.beginPath();
-      cx.ellipse(0, 0, 20, 11, 0, 0, Math.PI * 2);
-      cx.fill();
-      // White stripes
-      cx.strokeStyle = '#FFFFFF';
-      cx.lineWidth = 3.5;
-      cx.beginPath();
-      cx.moveTo(-6, -10); cx.quadraticCurveTo(-2, 0, -6, 10);
-      cx.moveTo(6, -9); cx.quadraticCurveTo(9, 0, 6, 9);
-      cx.stroke();
-      // Eye
-      cx.fillStyle = '#041C32';
-      cx.beginPath(); cx.arc(11, -2, 2.2, 0, Math.PI * 2); cx.fill();
-    } else if (c.type === 'tang') {
-      cx.fillStyle = '#FFD166';
-      cx.beginPath();
-      cx.moveTo(-14, 0);
-      cx.lineTo(-27, -11 + wag * 0.6);
-      cx.lineTo(-27, 11 + wag * 0.6);
-      cx.closePath();
-      cx.fill();
-      cx.beginPath();
-      cx.ellipse(0, 0, 17, 13, 0, 0, Math.PI * 2);
-      cx.fill();
-      cx.fillStyle = '#041C32';
-      cx.beginPath(); cx.arc(9, -3, 2, 0, Math.PI * 2); cx.fill();
-    } else if (c.type === 'blue') {
-      cx.fillStyle = '#00B4D8';
-      cx.beginPath();
-      cx.moveTo(-14, 0);
-      cx.lineTo(-26, -8 + wag * 0.5);
-      cx.lineTo(-26, 8 + wag * 0.5);
-      cx.closePath();
-      cx.fill();
-      cx.beginPath();
-      cx.ellipse(0, 0, 18, 9, 0, 0, Math.PI * 2);
-      cx.fill();
-      cx.fillStyle = '#FFE7A0';
-      cx.beginPath(); cx.ellipse(-2, 0, 7, 3, 0, 0, Math.PI * 2); cx.fill();
-      cx.fillStyle = '#041C32';
-      cx.beginPath(); cx.arc(10, -2, 2, 0, Math.PI * 2); cx.fill();
-    } else if (c.type === 'turtle') {
-      var flap = Math.sin(c.phase * 1.4) * 6;
-      // Flippers
-      cx.fillStyle = '#52B788';
-      cx.beginPath(); cx.ellipse(6, 12 + flap * 0.4, 9, 4, 0.6, 0, Math.PI * 2); cx.fill();
-      cx.beginPath(); cx.ellipse(-10, 10 - flap * 0.3, 7, 3.5, -0.5, 0, Math.PI * 2); cx.fill();
-      // Head
-      cx.beginPath(); cx.arc(24, -1, 7, 0, Math.PI * 2); cx.fill();
-      cx.fillStyle = '#041C32';
-      cx.beginPath(); cx.arc(26, -2.5, 1.5, 0, Math.PI * 2); cx.fill();
-      // Shell
-      cx.fillStyle = '#2A9D8F';
-      cx.beginPath(); cx.ellipse(0, 0, 20, 13, 0, 0, Math.PI * 2); cx.fill();
-      cx.strokeStyle = '#B7E4C7';
-      cx.lineWidth = 1.4;
-      cx.beginPath(); cx.ellipse(0, 0, 12, 7, 0, 0, Math.PI * 2); cx.stroke();
-    } else if (c.type === 'jelly') {
-      var pulse = Math.sin(c.phase * 1.6) * 2.5;
-      cx.fillStyle = c.color;
-      cx.beginPath();
-      cx.arc(0, 0, 14 + pulse * 0.4, Math.PI, 0);
-      cx.quadraticCurveTo(14, 6, 0, 4);
-      cx.quadraticCurveTo(-14, 6, -14 - pulse * 0.4, 0);
-      cx.fill();
-      cx.strokeStyle = c.color;
-      cx.lineWidth = 1.8;
-      for (var t = -8; t <= 8; t += 4) {
-        cx.beginPath();
-        cx.moveTo(t, 4);
-        cx.quadraticCurveTo(t + Math.sin(c.phase + t) * 4, 16, t, 28);
-        cx.stroke();
+    if (c.type === 'jelly') {
+      var pulse = Math.sin(c.phase * 1.45);
+      var bellH = dh * 0.42;
+      var sx = 1 + pulse * 0.065;
+      var sy = 1 - pulse * 0.05;
+      cx.scale(sx, sy);
+      // Draw bell cleanly
+      cx.drawImage(im, 0, 0, im.naturalWidth, im.naturalHeight * 0.42, -dw * 0.5, -dh * 0.5, dw, bellH);
+      // Draw flowing tentacles in horizontal strips for organic sway
+      var strips = 8, srcStart = im.naturalHeight * 0.42, srcBand = (im.naturalHeight * 0.58) / strips;
+      var dstBand = (dh * 0.58) / strips;
+      for (var s = 0; s < strips; s++) {
+        var frac = (s + 1) / strips;
+        var dx = Math.sin(c.phase * 1.6 - frac * 3.2) * (frac * 5.2);
+        cx.drawImage(
+          im,
+          0, srcStart + s * srcBand, im.naturalWidth, srcBand + 1,
+          -dw * 0.5 + dx, -dh * 0.5 + bellH + s * dstBand, dw, dstBand + 0.8
+        );
       }
+      cx.restore();
+      return;
+    }
+
+    cx.scale(c.dir, 1);
+
+    if (c.type === 'turtle') {
+      var tilt = Math.sin(c.phase * 1.2) * 0.055;
+      var glide = 1 + Math.sin(c.phase * 1.2) * 0.025;
+      cx.rotate(tilt);
+      cx.scale(glide, 2 - glide);
+      cx.drawImage(im, -dw * 0.5, -dh * 0.5, dw, dh);
+      cx.restore();
+      return;
+    }
+
+    // Nemo & Dory: subtle pitch tilt + segmented body-to-tail swim wave
+    cx.rotate(Math.cos(c.phase) * 0.05);
+    var slices = 12;
+    var sw = im.naturalWidth / slices;
+    var sliceW = dw / slices;
+    var wagAmp = dh * 0.13;
+    for (var k = 0; k < slices; k++) {
+      // Head is on the right (k = slices - 1), tail is on the left (k = 0)
+      var tailWeight = (slices - 1 - k) / (slices - 1);
+      var flex = tailWeight < 0.25 ? 0 : Math.pow((tailWeight - 0.25) / 0.75, 1.45);
+      var dy = Math.sin(c.phase * 2.5 - tailWeight * 3.2) * flex * wagAmp;
+      cx.drawImage(
+        im,
+        k * sw, 0, sw + 0.8, im.naturalHeight,
+        -dw * 0.5 + k * sliceW, -dh * 0.5 + dy, sliceW + 0.6, dh
+      );
     }
     cx.restore();
   }
@@ -1619,6 +1689,8 @@ document.documentElement.classList.add('js');
     var dt = lastTs ? Math.min((ts - lastTs) / 16.667, 2.5) : 1;
     lastTs = ts;
     cx.clearRect(0, 0, W, H);
+    var photoIm = $('shotimg');
+    var babyBox = photoIm && photoIm.parentNode ? photoIm.parentNode.getBoundingClientRect() : null;
 
     // Update & draw swimming sea creatures (delta-time normalized for steady speed)
     for (var j = 0; j < creatures.length; j++) {
@@ -1627,15 +1699,15 @@ document.documentElement.classList.add('js');
       if (c.type === 'jelly') {
         c.x += (c.vx + Math.sin(c.phase * 0.7) * 0.35) * dt;
         c.y += c.vy * dt;
-        if (c.y < -50) creatures[j] = createCreature(false);
+        if (c.y < -140) creatures[j] = createCreature(false);
       } else {
         c.x += c.dir * c.speed * dt;
         c.y += Math.sin(c.phase) * c.bobAmp * dt;
-        if ((c.dir === 1 && c.x > W + 80) || (c.dir === -1 && c.x < -80)) {
+        if ((c.dir === 1 && c.x > W + 140) || (c.dir === -1 && c.x < -140)) {
           creatures[j] = createCreature(false);
         }
       }
-      drawFish(c);
+      drawFish(c, babyBox);
     }
 
     // Update & draw bubbles (delta-time normalized for steady speed)
@@ -1688,8 +1760,8 @@ document.documentElement.classList.add('js');
     opened = true;
     gate.classList.add('open');
     doc.classList.add('go');
-    setTimeout(function () { gate.style.display = 'none'; }, 950);
-    setTimeout(function () { burstBubbles(W / 2, H * 0.48, 72); }, 320);
+    setTimeout(function () { gate.style.display = 'none'; }, 1220);
+    setTimeout(function () { burstBubbles(W / 2, H * 0.45, 76); }, 280);
   }
   if (reduce) {
     gate.style.display = 'none';
@@ -1700,7 +1772,7 @@ document.documentElement.classList.add('js');
     gate.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGate(); }
     });
-    setTimeout(openGate, 3600);
+    setTimeout(openGate, 4200);
   }
 
   /* Optional personalized greeting via ?to=Name */
@@ -2001,12 +2073,18 @@ document.documentElement.classList.add('js');
      ========================================================================= */
   var shot = $('shot'), tilt = $('tilt'), img = $('shotimg'), fallback = $('photoFallback');
 
-  for (var k = 0; k < 12; k++) {
+  // Place sparkles strictly in sunbeams, side water & reef corners — never over baby Riyaan
+  var sparkleZones = [
+    [10, 9], [26, 14], [44, 7], [62, 13], [84, 10],
+    [9, 36], [14, 54], [74, 42], [89, 52],
+    [12, 87], [46, 91], [86, 88]
+  ];
+  for (var k = 0; k < sparkleZones.length; k++) {
     var sp = document.createElement('i');
     sp.className = 'sp';
-    sp.style.left = (4 + Math.random() * 92) + '%';
-    sp.style.top = (4 + Math.random() * 92) + '%';
-    var sz = 10 + Math.random() * 14;
+    sp.style.left = (sparkleZones[k][0] + (Math.random() - 0.5) * 3) + '%';
+    sp.style.top = (sparkleZones[k][1] + (Math.random() - 0.5) * 3) + '%';
+    var sz = 10 + Math.random() * 13;
     sp.style.width = sp.style.height = sz + 'px';
     sp.style.animationDelay = (Math.random() * 2) + 's';
     sp.style.animationDuration = (1.1 + Math.random() * 1) + 's';
